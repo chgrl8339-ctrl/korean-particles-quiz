@@ -793,11 +793,11 @@ function renderBoard() {
   const medals = ["🥇", "🥈", "🥉"];
   let h = "";
   entries.forEach(function (e, i) {
-    const medal = medals[i] || (i + 1);
+    const medal = (e.has && e.correct > 0) ? (medals[i] || (i + 1)) : (i + 1);
     const w = Math.max(0, Math.min(100, e.correct));
     const tag = e.src === "local" ? "📱 энэ утас" : (e.src === "ext" ? "📥 нэмсэн оноо" : "Одоогоор оноо алга");
     const sub = e.has ? (e.answered ? (e.pct + "% · " + e.answered + " асуултад хариулсан") : "") : "";
-    h += '<div class="board-row' + (i === 0 && e.has ? " top1" : "") + '">';
+    h += '<div class="board-row' + (i === 0 && e.has && e.correct > 0 ? " top1" : "") + '">';
     h += '<div class="medal">' + medal + '</div>';
     h += '<div class="board-main"><div class="board-name">' + esc(e.name) + '</div><div class="board-tag">' + tag + (sub ? " · " + sub : "") + '</div><div class="board-bar"><div class="board-fill" style="width:' + w + '%"></div></div></div>';
     h += '<div class="board-score">' + e.correct + '<small> / 100</small></div>';
