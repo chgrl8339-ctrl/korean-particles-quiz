@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Солонгос хэлний тийн ялгал — 10 дүрэм · 100 асуулт</title>
-<meta name="description" content="Ахмад настай эгч, ээжүүдэд зориулсан том үсэгтэй, ойлгомжтой солонгос хэлний тийн ялгалын 10 дүрэм ба 100 асуулттай шалгалт.">
+<title>🔥 7 өдрийн чаллэнж — Солонгос хэлний тийн ялгал</title>
+<meta name="description" content="Ахмад настай эгч, ээжүүдэд зориулсан 🔥 7 өдрийн чаллэнж: өдөр бүр хичээл + сорил хамт, 10 дүрэм · 100 асуулт, амьд онооны самбар.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="mn_MN">
-<meta property="og:title" content="Солонгос хэлний тийн ялгал — 10 дүрэм · 100 асуулт">
-<meta property="og:description" content="Том үсэгтэй, ойлгомжтой 10 дүрэм. 2 сонголттой 100 асуулт. Оноогоо 1 дарж хуулаад илгээнэ үү!">
+<meta property="og:title" content="🔥 7 өдрийн чаллэнж — Солонгос хэлний тийн ялгал">
+<meta property="og:description" content="Өдөр бүр хичээл + сорил хамт. 7 өдөр · 100 асуулт · амьд онооны самбар!">
 <link rel="icon" href="favicon.ico">
 <style>
 :root{
@@ -28,7 +28,7 @@ button{cursor:pointer;-webkit-tap-highlight-color:transparent;}
 .site-head h1{margin:0;font-size:28px;line-height:1.25;font-weight:900;letter-spacing:-0.01em;}
 .site-head .sub{margin:6px 0 0;font-size:19px;font-weight:800;color:#FDE68A;}
 .tabs{position:sticky;top:0;z-index:50;background:var(--navy);padding:8px 10px 10px;display:flex;gap:8px;box-shadow:0 4px 0 rgba(0,0,0,.18);}
-.tab{flex:1 1 0;min-height:58px;border-radius:14px;border:3px solid #94A3B8;background:#1E293B;color:#fff;font-size:19px;font-weight:900;padding:4px 2px;line-height:1.2;}
+.tab{flex:1 1 0;min-height:58px;border-radius:14px;border:3px solid #94A3B8;background:#1E293B;color:#fff;font-size:18px;font-weight:900;padding:4px 2px;line-height:1.18;}
 .tab.active{background:var(--yellow);color:#111827;border-color:#111827;}
 main{padding-top:6px;padding-bottom:70px;}
 section[hidden]{display:none;}
@@ -172,20 +172,63 @@ textarea.inp{min-height:96px;line-height:1.5;}
 .add-msg.err{background:var(--red-bg);border-color:var(--red);color:var(--red);}
 .board-reset{margin-top:18px;}
 .foot{padding:20px 14px 30px;text-align:center;font-size:18px;font-weight:700;color:#1F2937;}
+
+/* ---------- 🔥 7-day challenge ---------- */
+.plan-card{margin-top:18px;background:#fff;border:3px solid var(--border);border-radius:18px;padding:14px 14px 8px;}
+.plan-title{margin:0;font-size:23px;font-weight:900;line-height:1.3;}
+.plan-sub{margin:6px 0 6px;font-size:18px;font-weight:800;color:#1F2937;}
+.plan-row{display:flex;align-items:center;gap:8px;padding:9px 0;border-top:2px dashed #CBD5E1;}
+.plan-row:first-child{border-top:0;}
+.plan-day{flex:0 0 auto;min-width:76px;font-size:18px;font-weight:900;background:#0F172A;color:#fff;border-radius:10px;padding:4px 8px;text-align:center;white-space:nowrap;}
+.plan-topic{flex:1 1 auto;min-width:0;font-size:19px;font-weight:800;line-height:1.3;overflow-wrap:anywhere;}
+.plan-cnt{flex:0 0 auto;font-size:17px;font-weight:900;color:#1F2937;white-space:nowrap;}
+.chips .chip.done{background:#D1FAE5;border-color:#065F46;color:#065F46;}
+.chips .chip.done.active{background:#111827;border-color:#111827;color:#fff;}
+.day-head{background:var(--navy);color:#fff;border-radius:18px;border:3px solid #111827;padding:14px 16px;margin-top:6px;}
+.day-kicker{font-size:17px;font-weight:900;color:#FDE68A;}
+.day-title{font-size:27px;font-weight:900;line-height:1.3;margin:4px 0 6px;overflow-wrap:anywhere;}
+.day-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}
+.day-sub{font-size:19px;font-weight:800;color:#E5E7EB;flex:1 1 180px;}
+.day-head .mini{flex:0 0 auto;background:#FDE047;}
+.day-tip{margin:10px 0 0;font-size:18px;font-weight:800;text-align:center;color:#1F2937;}
+.big-btn.day-start{margin-top:14px;font-size:23px;}
+#dayLesson .rule-card:first-child{margin-top:14px;}
+#dayLesson .golden{margin-top:14px;}
+.d-badge{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:2px solid #111827;font-size:15px;font-weight:900;background:#F1F5F9;color:#111827;margin-right:4px;}
+.d-badge.lit{background:#065F46;border-color:#065F46;color:#fff;}
+.board-days{margin-top:4px;display:flex;flex-wrap:wrap;gap:3px;}
+.board-days .d-badge{margin-right:0;width:24px;height:24px;font-size:13px;}
+.res-days{margin-top:12px;display:flex;justify-content:center;flex-wrap:wrap;gap:5px;}
+.res-days .d-badge{width:32px;height:32px;font-size:17px;margin-right:0;border-color:#94A3B8;background:#1E293B;color:#CBD5E1;}
+.res-days .d-badge.lit{background:#22C55E;border-color:#22C55E;color:#06281A;}
+.res-sync{margin-top:10px;font-size:17px;font-weight:900;color:#BBF7D0;}
+.sync-line{margin:2px 0 6px;font-size:17px;font-weight:900;color:#065F46;background:#D1FAE5;border:2px solid #065F46;border-radius:12px;padding:6px 10px;}
+.sync-line.warn{color:#7C2D12;background:#FEF3C7;border-color:#92400E;}
+.sync-line.off{color:#374151;background:#E5E7EB;border-color:#6B7280;}
+.board-status{margin:8px 0 4px;font-size:19px;font-weight:900;border-radius:12px;padding:8px 12px;border:2px solid #065F46;background:#D1FAE5;color:#065F46;}
+.board-status.warn{background:#FEF3C7;border-color:#92400E;color:#7C2D12;}
+.board-status.loading{background:#E0E7FF;border-color:#1E3A8A;color:#1E3A8A;}
+.mini.sync{background:#E0E7FF;}
+.mini:disabled{opacity:.5;}
+details.res-copy,details.board-local{margin-top:14px;background:#fff;border:3px solid #111827;border-radius:16px;padding:10px 12px;}
+details.res-copy summary,details.board-local summary{cursor:pointer;font-size:20px;font-weight:900;padding:4px 2px;}
+details.board-local{margin-top:18px;}
+details.res-copy .big-btn{margin-top:10px;}
+.board-add-old{display:none;}
 </style>
 </head>
 <body>
 
 <header class="site-head">
   <div class="wrap">
-    <h1>🇰🇷 Солонгос хэлний тийн ялгал</h1>
-    <p class="sub">10 дүрэм · 100 асуулт · Том үсэгтэй, ойлгомжтой</p>
+    <h1>🔥 7 өдрийн чаллэнж</h1>
+    <p class="sub">Солонгос хэлний тийн ялгал · 10 дүрэм · 100 асуулт</p>
   </div>
 </header>
 
 <nav class="tabs" role="tablist" aria-label="Хэсгүүд">
   <button class="tab" id="tabBtn-lesson" role="tab" data-tab="lesson">📖 Хичээл</button>
-  <button class="tab" id="tabBtn-quiz" role="tab" data-tab="quiz">✍️ Шалгалт</button>
+  <button class="tab" id="tabBtn-quiz" role="tab" data-tab="quiz">🔥 7 өдөр</button>
   <button class="tab" id="tabBtn-board" role="tab" data-tab="board">🏆 Самбар</button>
 </nav>
 
@@ -193,27 +236,33 @@ textarea.inp{min-height:96px;line-height:1.5;}
   <!-- ================= LESSON ================= -->
   <section id="tab-lesson" aria-label="Хичээл"></section>
 
-  <!-- ================= QUIZ ================= -->
-  <section id="tab-quiz" aria-label="Шалгалт">
+  <!-- ================= 7-DAY CHALLENGE (QUIZ) ================= -->
+  <section id="tab-quiz" aria-label="7 өдрийн чаллэнж">
     <!-- Learner picker -->
     <div id="picker">
       <h2 class="screen-h">Хэн шалгалт өгөх вэ? 👇</h2>
-      <p class="welcome">Ариунболор эгч, Энхтуяа эгч, Оюунаа эгч, Цэндсүрэн ээж — 10 дүрэм, 100 асуулттай тийн ялгалын шалгалтад тавтай морил! 🎉</p>
+      <p class="welcome">Ариунболор эгч, Энхтуяа эгч, Оюунаа эгч, Цэндсүрэн ээж — 🔥 7 өдрийн чаллэнжид тавтай морил! Өдөр бүр <b>хичээл + сорил хамт</b>. 🎉</p>
       <div class="learner-grid" id="learnerGrid"></div>
       <div class="custom-row">
         <label for="customName">Бусад нэр (заавал биш)</label>
         <input class="inp" id="customName" type="text" maxlength="24" autocomplete="off" placeholder="Нэрээ бичнэ үү">
         <button class="big-btn yellow" id="btnCustomGo" type="button">Эхлэх →</button>
       </div>
+
+      <div class="plan-card" id="planCard">
+        <h2 class="plan-title">🔥 7 өдрийн чаллэнж — төлөвлөгөө</h2>
+        <p class="plan-sub">Өдөр бүр: <b>хичээл + сорил хамт</b> · Нийт 100 асуулт</p>
+        <div id="planList"></div>
+      </div>
     </div>
 
-    <!-- Quiz screen -->
-    <div id="quiz" hidden>
+    <!-- Challenge screen: day lesson / quiz / result -->
+    <div id="challenge" hidden>
       <div class="q-top">
         <div class="who">👤 <span id="qName"></span><button class="mini" id="btnSwitch" type="button">Нэр солих</button></div>
         <div class="q-actions">
-          <button class="mini send" id="btnSend" type="button">📤 Хариугаа илгээх</button>
-          <button class="mini danger" id="btnReset" type="button">🔄 Шинээр эхлэх</button>
+          <button class="mini sync" id="btnSync" type="button">☁️ Оноогоо илгээх</button>
+          <button class="mini danger" id="btnReset" type="button">🔄 Эхнээс</button>
         </div>
       </div>
       <div class="confirm-box" id="resetConfirm" hidden>
@@ -223,99 +272,127 @@ textarea.inp{min-height:96px;line-height:1.5;}
           <button id="btnResetNo" type="button">Болих</button>
         </div>
       </div>
-      <div class="chips" id="chips" role="tablist" aria-label="Тийн ялгал сонгох"></div>
-      <div class="progress-wrap">
-        <div class="prog-text"><span id="progPos"></span><span id="progAll"></span></div>
-        <div class="prog-bar"><div id="progFill"></div></div>
-      </div>
-      <article class="q-card" id="qCard">
-        <div class="q-tags">
-          <span class="q-rule" id="qRule"></span>
-          <span class="q-hint" id="qHint" hidden></span>
-        </div>
-        <div class="q-sentence" id="qSentence"></div>
-        <div class="q-mn" id="qMn"></div>
-        <div class="opts" id="opts"></div>
-        <div class="feedback" id="feedback" hidden>
-          <div class="fb-head" id="fbHead"></div>
-          <div class="fb-correct" id="fbCorrect"></div>
-          <div class="fb-why"><span id="fbWhy"></span></div>
-        </div>
-        <button class="big-btn next" id="btnNext" type="button" hidden></button>
-      </article>
-    </div>
 
-    <!-- Result screen -->
-    <div id="result" hidden>
-      <div class="res-card">
-        <div class="res-name" id="resName"></div>
-        <div class="res-score" id="resScore"></div>
-        <div class="res-sub" id="resSub"></div>
-        <div class="res-msg" id="resMsg"></div>
-      </div>
-      <div class="res-break" id="resBreak"></div>
-      <div id="resMissed"></div>
-      <div class="res-actions">
-        <button class="big-btn yellow" id="btnCopy" type="button">📋 Хариугаа хуулах (Оюутны дүн илгээх)</button>
-      </div>
-      <div class="copy-banner" id="copyBanner" hidden>✅ Хуулагдлаа! Одоо Мессенжер / Какао дээр буулгаад (Paste) явуулна уу!</div>
-      <label class="ta-label" for="copyBox">Эсвэл доорх текстийг гараар хуулна уу (дарвал бүгдийг сонгоно):</label>
-      <textarea id="copyBox" readonly></textarea>
-      <div class="res-actions">
-        <button class="big-btn" id="btnBackQuiz" type="button">← Шалгалт руу буцах</button>
-        <button class="big-btn danger" id="btnRetry" type="button">🔄 Дахин өгөх</button>
-      </div>
-      <div class="confirm-box" id="retryConfirm" hidden>
-        <div id="retryConfirmText"></div>
-        <div class="confirm-actions">
-          <button class="yes" id="btnRetryYes" type="button">Тийм, дахин эхлэх</button>
-          <button id="btnRetryNo" type="button">Болих</button>
+      <div class="chips" id="chips" role="tablist" aria-label="Өдөр сонгох"></div>
+      <div class="sync-line" id="syncLine"></div>
+
+      <!-- Day lesson screen (хичээл + сорил хамт) -->
+      <div id="dayView" hidden>
+        <div class="day-head">
+          <div class="day-kicker">🔥 7 өдрийн чаллэнж</div>
+          <h2 class="day-title" id="dayTitle"></h2>
+          <div class="day-row">
+            <div class="day-sub" id="daySub"></div>
+            <button class="mini" id="btnSkipLesson" type="button" hidden>⏭ Сорил руу →</button>
+          </div>
         </div>
+        <div id="dayLesson"></div>
+        <button class="big-btn next day-start" id="btnDayStart" type="button"></button>
+        <p class="day-tip" id="dayTip">👆 Дээрх хичээлийг уншаад, шалгалтаа эхлүүлээрэй.</p>
+      </div>
+
+      <!-- Quiz screen -->
+      <div id="quiz" hidden>
+        <div class="progress-wrap">
+          <div class="prog-text"><span id="progPos"></span><span id="progAll"></span></div>
+          <div class="prog-bar"><div id="progFill"></div></div>
+        </div>
+        <article class="q-card" id="qCard">
+          <div class="q-tags">
+            <span class="q-rule" id="qRule"></span>
+            <span class="q-hint" id="qHint" hidden></span>
+          </div>
+          <div class="q-sentence" id="qSentence"></div>
+          <div class="q-mn" id="qMn"></div>
+          <div class="opts" id="opts"></div>
+          <div class="feedback" id="feedback" hidden>
+            <div class="fb-head" id="fbHead"></div>
+            <div class="fb-correct" id="fbCorrect"></div>
+            <div class="fb-why"><span id="fbWhy"></span></div>
+          </div>
+          <button class="big-btn next" id="btnNext" type="button" hidden></button>
+        </article>
+      </div>
+
+      <!-- Result screen -->
+      <div id="result" hidden>
+        <div class="res-card">
+          <div class="res-name" id="resName"></div>
+          <div class="res-score" id="resScore"></div>
+          <div class="res-sub" id="resSub"></div>
+          <div class="res-msg" id="resMsg"></div>
+          <div class="res-days" id="resDays"></div>
+          <div class="res-sync" id="resSync"></div>
+        </div>
+        <div class="res-break" id="resBreak"></div>
+        <div id="resMissed"></div>
+        <div class="res-actions">
+          <button class="big-btn next" id="btnNextDay" type="button"></button>
+          <button class="big-btn yellow" id="btnBoardFromResult" type="button">🏆 Амьд самбар харах</button>
+        </div>
+        <div class="res-actions">
+          <button class="big-btn" id="btnBackDay" type="button">← Өдрийн хичээл рүү буцах</button>
+          <button class="big-btn danger" id="btnRetry" type="button">🔄 Энэ өдрийг дахин өгөх</button>
+        </div>
+        <div class="confirm-box" id="retryConfirm" hidden>
+          <div id="retryConfirmText"></div>
+          <div class="confirm-actions">
+            <button class="yes" id="btnRetryYes" type="button">Тийм, дахин эхлэх</button>
+            <button id="btnRetryNo" type="button">Болих</button>
+          </div>
+        </div>
+        <details class="res-copy" id="copyDetails">
+          <summary>📋 Хариугаа хуулах (нөөц)</summary>
+          <button class="big-btn yellow" id="btnCopy" type="button">📋 Хариугаа хуулах</button>
+          <div class="copy-banner" id="copyBanner" hidden></div>
+          <label class="ta-label" for="copyBox">Эсвэл доорх текстийг гараар хуулна уу (дарвал бүгдийг сонгоно):</label>
+          <textarea id="copyBox" readonly></textarea>
+        </details>
       </div>
     </div>
   </section>
 
   <!-- ================= BOARD ================= -->
   <section id="tab-board" aria-label="Онооны самбар">
-    <h2 class="screen-h">🏆 Онооны самбар</h2>
+    <h2 class="screen-h">🏆 Амьд самбар</h2>
+    <div class="board-status" id="boardStatus">☁️ Амьд самбар холбогдож байна…</div>
+    <button class="big-btn yellow" id="btnBoardRefresh" type="button">🔄 Шинэчлэх</button>
     <div id="boardList"></div>
-    <p class="board-note">ℹ️ Оноо нь энэ утасны санах ойд (localStorage) хадгалагдана. Өөр утсан дээрх оноог доор «➕ Бусдын оноо нэмэх» хэсэгт хуулж нэмнэ үү.</p>
-    <div class="board-add">
-      <h3>➕ Бусдын оноо нэмэх</h3>
-      <p>Хуулсан мессежээ (дотор нь <b>SCORE|нэр|оноо|нийт</b> мөр байна) доор буулгаад «Нэмэх» дарна уу:</p>
-      <textarea class="inp" id="pasteBox" placeholder="SCORE|Энхтуяа эгч|88|100"></textarea>
-      <button class="big-btn" id="btnPasteAdd" type="button">➕ Хуулснаас нэмэх</button>
-      <div class="add-msg" id="pasteMsg" hidden></div>
-      <div class="or-line">— эсвэл гараар —</div>
-      <p>Нэрээ сонгоод оноог (0–100) бичнэ үү:</p>
-      <div class="man-names" id="manNames"></div>
-      <input class="inp" id="manCustom" type="text" maxlength="24" autocomplete="off" placeholder="Бусад нэр (заавал биш)">
-      <div class="man-row">
-        <input class="inp" id="manScore" type="number" inputmode="numeric" min="0" max="100" placeholder="Оноо (0–100)">
-        <button class="big-btn" id="btnManAdd" type="button">➕ Нэмэх</button>
-      </div>
-      <div class="add-msg" id="manMsg" hidden></div>
-    </div>
-    <div class="board-reset">
-      <button class="big-btn danger" id="btnBoardReset" type="button">🗑️ Бүх оноог цэвэрлэх</button>
+    <p class="board-note">☁️ Оноо нь Google Sheet-д автоматаар хадгалагдаж, <b>бүх утсанд нэгэн зэрэг</b> харагдана. Ногоон <b>1–7</b> тоо = дууссан өдөр.</p>
+    <details class="board-local">
+      <summary>📱 Энэ утсанд хадгалагдсан хариултыг цэвэрлэх</summary>
+      <button class="big-btn danger" id="btnBoardReset" type="button">🗑️ Энэ утсыг цэвэрлэх</button>
       <div class="confirm-box" id="boardResetConfirm" hidden>
-        <div>⚠️ Бүх оноо болон хариултууд (бүх нэрээр) устана. Итгэлтэй байна уу?</div>
+        <div>⚠️ Энэ утсанд хадгалагдсан бүх хариулт (бүх нэрээр) устана. Самбарт илгээсэн оноо хэвээр үлдэнэ.</div>
         <div class="confirm-actions">
           <button class="yes" id="btnBoardResetYes" type="button">Тийм, устгах</button>
           <button id="btnBoardResetNo" type="button">Болих</button>
         </div>
       </div>
-    </div>
+    </details>
   </section>
+
 </main>
 
-<footer class="foot">Солонгос хэлний тийн ялгал · 10 дүрэм · 100 асуулт</footer>
+<footer class="foot">🔥 7 өдрийн чаллэнж · Солонгос хэлний тийн ялгал · 10 дүрэм · 100 асуулт</footer>
 
 <script>
 const RULES = [{"id": 1, "ko": "은 / 는", "chip": "은·는", "mn": "Сэдвийн тийн ялгал", "color": "#1E40AF", "ask": "«Юуны тухай ярьж байна?» — өгүүлбэрийн сэдвийг заана.", "formula": [["받침 ○ (гийгүүлэгчтэй)", "은"], ["받침 × (гийгүүлэгчгүй)", "는"]], "examples": [["밥은 맛있어요.", "Хоол амттай."], ["저는 학생이에요.", "Би оюутан."], ["날씨는 좋아요.", "Цаг агаар сайн."]], "tip": "«김치는» ✓, «김치은» ✗. «김치» эгшгээр төгссөн (받침 ×) тул «는».", "sum": {"o": "은", "x": "는", "note": "Сэдвийн тухай"}}, {"id": 2, "ko": "이 / 가", "chip": "이·가", "mn": "Өгүүлэгдэхүүний тийн ялгал", "color": "#065F46", "ask": "«Хэн? Юу?» — үйл хөдлийг хийж буй хэн/юуг заана.", "formula": [["받침 ○", "이"], ["받침 ×", "가"]], "examples": [["비가 와요.", "Бороо орж байна."], ["사람이 많아요.", "Хүн их байна."], ["고양이가 귀여워요.", "Муур хөөрхөн."]], "tip": "«친구가» ✓, «친구이» ✗. «친구» доор гийгүүлэгч байхгүй (받침 ×) тул «가».", "sum": {"o": "이", "x": "가", "note": "Хэн? Юу?"}}, {"id": 3, "ko": "을 / 를", "chip": "을·를", "mn": "Тусагдахууны тийн ялгал", "color": "#92400E", "ask": "«Юуг? Хэнийг?» — үйл хөдлийн объектыг заана.", "formula": [["받침 ○", "을"], ["받침 ×", "를"]], "examples": [["우유를 마셔요.", "Сүү уудаг."], ["빵을 사요.", "Талх авдаг."], ["영화를 봐요.", "Кино үздэг."]], "tip": "«우유를» ✓, «우유을» ✗. «우유» доор гийгүүлэгч байхгүй (받침 ×) тул «를».", "sum": {"o": "을", "x": "를", "note": "Юуг? Хэнийг?"}}, {"id": 4, "ko": "에", "chip": "에", "mn": "Цаг · зүг · байршил", "color": "#5B21B6", "ask": "«Хаашаа? Хэзээ? Хаана байгаа?» — цаг, явах зүг, байгаа газрыг заана. (Үйл хөдөл БОЛОХГҮЙ)", "formula": [["Цаг", "아침에 · 3시에"], ["Явах зүг · байгаа газар", "집에 · 학교에"]], "examples": [["학교에 가요.", "Сургууль руу явна."], ["아침에 일어나요.", "Өглөө босдог."], ["집에 있어요.", "Гэртээ байна."]], "tip": "«병원에 가요» ✓, «병원에서 가요» ✗. «가다/오다» (явах/ирэх) = зүг → «에».", "sum": {"o": "에", "x": "에", "note": "Цаг · зүг · байршил"}}, {"id": 5, "ko": "에서", "chip": "에서", "mn": "Үйл хөдөл · эхлэх цэг", "color": "#9F1239", "ask": "«Хаана юм хийж байгаа? Хаанаас?» — үйл хөдөл болж буй газар, эхлэх цэгийг заана.", "formula": [["Үйл хөдөл болох газар", "공원에서"], ["Эхлэх цэг", "한국에서"]], "examples": [["공원에서 운동해요.", "Цэцэрлэгт хүрээлэнд дасгал хийдэг."], ["집에서 요리해요.", "Гэртээ хоол хийдэг."], ["한국에서 왔어요.", "Солонгосоос ирсэн."]], "tip": "«집에서 요리해요» ✓, «집에 요리해요» ✗. Үйл хөдөл болж буй газар → «에서».", "sum": {"o": "에서", "x": "에서", "note": "Үйл хөдөл · эхлэл"}}, {"id": 6, "ko": "의", "chip": "의", "mn": "Харьяалал", "color": "#155E75", "ask": "«Хэний? Юуны?» — эзэн, харьяаг заана.", "formula": [["Хэний? Юуны?", "의 (бүх үгэнд)"]], "examples": [["엄마의 가방", "Ээжийн цүнх"], ["친구의 전화번호", "Найзын утасны дугаар"], ["선생님의 책", "Багшийн ном"]], "tip": "«언니의 가방» ✓, «언니에 가방» ✗. Хэн/юуны → «의».", "sum": {"o": "의", "x": "의", "note": "Харьяалал"}}, {"id": 7, "ko": "(으)로", "chip": "(으)로", "mn": "Арга · унаа · чиглэл", "color": "#3730A3", "ask": "«Юугаар? Ямар унаагаар? Тийшээ?» — арга, унаа, чиглэлийг заана.", "formula": [["받침 ○", "으로"], ["받침 × · ㄹ", "로"]], "examples": [["지하철로 가요.", "Метроор явна. (ㄹ → 로!)"], ["택시로 가요.", "Таксиар явна."], ["손으로 써요.", "Гараар бичдэг."]], "tip": "«지하철로» ✓, «지하철으로» ✗. Доор нь «ㄹ» (지하철, 연필, 서울) бол «로»!", "sum": {"o": "으로", "x": "로", "note": "ㄹ → 로"}}, {"id": 8, "ko": "와/과 · (이)랑", "chip": "와·과", "mn": "Хамтрал", "color": "#9A3412", "ask": "«Хэнтэй? Юутай? Болон» — хамт хийх хүн/юмыг заана.", "formula": [["받침 ○", "과 · 이랑"], ["받침 ×", "와 · 랑"]], "examples": [["엄마와 같이 가요.", "Ээжтэйгээ хамт явна."], ["책과 연필", "Ном ба харандаа"], ["친구랑 밥을 먹어요.", "Найзтайгаа хоол иддэг."]], "tip": "«엄마와» ✓, «엄마과» ✗ · «가족이랑» ✓, «가족랑» ✗. «하고» нь бүх үгэнд: «친구하고», «동생하고».", "sum": {"o": "과 · 이랑", "x": "와 · 랑", "note": "(이)랑 · 하고"}}, {"id": 9, "ko": "에게 / 한테 / 께", "chip": "에게·께", "mn": "Хүнд хандах", "color": "#9D174D", "ask": "«Хэнд?» — хүн, амьтанд хандана. Хүний нэрний дараа «에» БОЛОХГҮЙ!", "formula": [["Хүнд (ярианы · бичгийн)", "한테 · 에게"], ["Ахмад · хүндэтгэлтэй", "께"]], "examples": [["친구한테 전화해요.", "Найз руугаа утсаар залгана."], ["선생님에게 물어봐요.", "Багшаас асуудаг."], ["할머니께 선물을 드려요.", "Эмээдээ бэлэг өгдөг."]], "tip": "«친구한테» ✓, «친구에» ✗. Хүнд «에» биш «에게/한테/께».", "sum": {"o": "에게 · 한테", "x": "께", "note": "Хүнд (에 ❌)"}}, {"id": 10, "ko": "부터 ~ 까지", "chip": "부터~까지", "mn": "Эхлэх ба дуусах цэг", "color": "#3F6212", "ask": "«Хэзээнээс? Хэзээ хүртэл?» — эхлэх ба дуусах цаг, замыг заана.", "formula": [["Эхлэх цаг", "9시부터"], ["Дуусах цаг", "6시까지"]], "examples": [["9시부터 수업해요.", "9 цагаас хичээл ордог."], ["6시까지 일해요.", "6 цаг хүртэл ажилладаг."], ["서울에서 부산까지 가요.", "Сөүлээс Пусан хүртэл явна."]], "tip": "«9시부터 시작해요» ✓, «9시까지 시작해요» ✗. Эхлэх цаг → «부터». Газар бол «에서 ~ 까지».", "sum": {"o": "부터", "x": "까지", "note": "Газар: 에서~까지"}}];
 const QUESTIONS = [{"id": 1, "r": 1, "s": "( ___ ) 아침에 마셔요.", "ok": "우유는", "bad": "우유은", "mn": "Сүүг өглөө уудаг.", "why": "«우유» эгшгээр төгссөн (받침 ×) тул «는» авна. «우유은» ✗"}, {"id": 2, "r": 1, "s": "( ___ ) 맛있어요.", "ok": "김치는", "bad": "김치은", "mn": "Кимчи амттай.", "why": "«김치» доор гийгүүлэгч байхгүй (받침 ×) тул «는»."}, {"id": 3, "r": 1, "s": "( ___ ) 아주 좋아요.", "ok": "날씨는", "bad": "날씨은", "mn": "Цаг агаар маш сайн.", "why": "«날씨» 받침 × → «는»."}, {"id": 4, "r": 1, "s": "( ___ ) 조금 비싸요.", "ok": "물건은", "bad": "물건는", "mn": "Бараа жаахан үнэтэй.", "why": "«물건» доор «ㄴ» гийгүүлэгчтэй (받침 ○) тул «은»."}, {"id": 5, "r": 1, "s": "( ___ ) 달아요.", "ok": "사과는", "bad": "사과은", "mn": "Алим чихэрлэг.", "why": "«사과» 받침 × → «는»."}, {"id": 6, "r": 1, "s": "( ___ ) 아주 재미있어요.", "ok": "한국어는", "bad": "한국어은", "mn": "Солонгос хэл маш сонирхолтой.", "why": "«한국어» 받침 × → «는»."}, {"id": 7, "r": 1, "s": "( ___ ) 차가워요.", "ok": "물은", "bad": "물는", "mn": "Ус хүйтэн.", "why": "«물» доор «ㄹ» гийгүүлэгчтэй (받침 ○) тул «은»."}, {"id": 8, "r": 1, "s": "( ___ ) 학생이에요.", "ok": "동생은", "bad": "동생는", "mn": "Дүү маань оюутан.", "why": "«동생» доор «ㅇ» гийгүүлэгчтэй (받침 ○) тул «은»."}, {"id": 9, "r": 1, "s": "( ___ ) 2시에 끝나요.", "ok": "수업은", "bad": "수업는", "mn": "Хичээл 2 цагт таарна.", "why": "«수업» доор «ㅂ» гийгүүлэгчтэй (받침 ○) тул «은»."}, {"id": 10, "r": 1, "s": "( ___ ) 인기가 많아요.", "ok": "노래는", "bad": "노래은", "mn": "Дуу их алдартай.", "why": "«노래» 받침 × → «는»."}, {"id": 11, "r": 2, "s": "( ___ ) 기다려요.", "ok": "친구가", "bad": "친구이", "mn": "Найз хүлээж байна.", "why": "«친구» эгшгээр төгссөн (받침 ×) тул «가»."}, {"id": 12, "r": 2, "s": "( ___ ) 많아요.", "ok": "사람이", "bad": "사람가", "mn": "Хүн их байна.", "why": "«사람» доор «ㅁ» гийгүүлэгчтэй (받침 ○) тул «이»."}, {"id": 13, "r": 2, "s": "( ___ ) 와요.", "ok": "비가", "bad": "비이", "mn": "Бороо орж байна.", "why": "«비» 받침 × → «가»."}, {"id": 14, "r": 2, "s": "( ___ ) 많이 왔어요.", "ok": "눈이", "bad": "눈가", "mn": "Цас их орсон.", "why": "«눈» доор «ㄴ» гийгүүлэгчтэй (받침 ○) тул «이»."}, {"id": 15, "r": 2, "s": "( ___ ) 없어요.", "ok": "시간이", "bad": "시간가", "mn": "Цаг байхгүй.", "why": "«시간» доор «ㄴ» гийгүүлэгчтэй (받침 ○) тул «이»."}, {"id": 16, "r": 2, "s": "( ___ ) 귀여워요.", "ok": "고양이가", "bad": "고양이이", "mn": "Муур хөөрхөн.", "why": "«고양이» эгшгээр төгссөн (받침 ×) тул «가»."}, {"id": 17, "r": 2, "s": "( ___ ) 아파요.", "ok": "배가", "bad": "배이", "mn": "Гэдэс өвдөж байна.", "why": "«배» 받침 × → «가»."}, {"id": 18, "r": 2, "s": "( ___ ) 좋아요.", "ok": "음식이", "bad": "음식가", "mn": "Хоол сайн.", "why": "«음식» доор «ㄱ» гийгүүлэгчтэй (받침 ○) тул «이»."}, {"id": 19, "r": 2, "s": "( ___ ) 조금 있어요.", "ok": "돈이", "bad": "돈가", "mn": "Мөнгө жаахан байна.", "why": "«돈» доор «ㄴ» гийгүүлэгчтэй (받침 ○) тул «이»."}, {"id": 20, "r": 2, "s": "( ___ ) 재미있어요.", "ok": "영화가", "bad": "영화이", "mn": "Кино сонирхолтой.", "why": "«영화» 받침 × → «가»."}, {"id": 21, "r": 3, "s": "나는 매일 아침 ( ___ ) 마셔요.", "ok": "우유를", "bad": "우유을", "mn": "Би өдөр бүр өглөө сүү уудаг.", "why": "«우유»-гийн төгсгөл «유» доор гийгүүлэгч байхгүй (받침 ×) тул «를»."}, {"id": 22, "r": 3, "s": "( ___ ) 샀어요.", "ok": "빵을", "bad": "빵를", "mn": "Талх авсан.", "why": "«빵» доор «ㅇ» гийгүүлэгчтэй (받침 ○) тул «을»."}, {"id": 23, "r": 3, "s": "아침에 ( ___ ) 마셔요.", "ok": "커피를", "bad": "커피을", "mn": "Өглөө кофе уудаг.", "why": "«커피» 받침 × → «를»."}, {"id": 24, "r": 3, "s": "( ___ ) 마셔요.", "ok": "물을", "bad": "물를", "mn": "Ус уудаг.", "why": "«물» доор «ㄹ» гийгүүлэгчтэй (받침 ○) тул «을»."}, {"id": 25, "r": 3, "s": "저녁에 ( ___ ) 먹어요.", "ok": "밥을", "bad": "밥를", "mn": "Орой хоол иддэг.", "why": "«밥» доор «ㅂ» гийгүүлэгчтэй (받침 ○) тул «을»."}, {"id": 26, "r": 3, "s": "주말에 ( ___ ) 봐요.", "ok": "영화를", "bad": "영화을", "mn": "Амралтын өдөр кино үздэг.", "why": "«영화» 받침 × → «를»."}, {"id": 27, "r": 3, "s": "( ___ ) 좋아해요.", "ok": "고기를", "bad": "고기을", "mn": "Маханд дуртай.", "why": "«고기» 받침 × → «를»."}, {"id": 28, "r": 3, "s": "( ___ ) 읽어요.", "ok": "책을", "bad": "책를", "mn": "Ном уншдаг.", "why": "«책» доор «ㄱ» гийгүүлэгчтэй (받침 ○) тул «을»."}, {"id": 29, "r": 3, "s": "( ___ ) 불러요.", "ok": "노래를", "bad": "노래을", "mn": "Дуу дуулдаг.", "why": "«노래» 받침 × → «를»."}, {"id": 30, "r": 3, "s": "( ___ ) 오래 기다려요.", "ok": "버스를", "bad": "버스을", "mn": "Автбусыг удаан хүлээж байна.", "why": "«버스» 받침 × → «를»."}, {"id": 31, "r": 4, "s": "( ___ ) 가요.", "ok": "병원에", "bad": "병원에서", "mn": "Эмнэлэг рүү явна.", "why": "Явах зүгийг «에» гэж хэлнэ. «병원에서 가요» ✗ («에서» нь тэндээс гарах утгатай)."}, {"id": 32, "r": 4, "s": "( ___ ) 일어나요.", "ok": "아침에", "bad": "아침에서", "mn": "Өглөө босдог.", "why": "Цагийг «에» гэж хэлнэ. «아침에서» ✗"}, {"id": 33, "r": 4, "s": "( ___ ) 있어요.", "ok": "집에", "bad": "집에서", "mn": "Гэртээ байна.", "why": "Байгаа газрыг «에» гэж хэлнэ."}, {"id": 34, "r": 4, "s": "( ___ ) 친구를 만나요.", "ok": "주말에", "bad": "주말에서", "mn": "Амралтын өдөр найзтайгаа уулздаг.", "why": "Цагийг «에» гэж хэлнэ."}, {"id": 35, "r": 4, "s": "( ___ ) 도착해요.", "ok": "서울에", "bad": "서울에서", "mn": "Сөүлд ирж буй.", "why": "Очих газар (зүг) → «에»."}, {"id": 36, "r": 4, "s": "우유가 ( ___ ) 있어요.", "ok": "냉장고에", "bad": "냉장고에서", "mn": "Сүү хөргөгчинд байна.", "why": "Юм байгаа газрыг «에» гэж хэлнэ."}, {"id": 37, "r": 4, "s": "( ___ ) 도착했어요.", "ok": "공항에", "bad": "공항에서", "mn": "Нисэх буудалд ирлээ.", "why": "Очих газар (зүг) → «에»."}, {"id": 38, "r": 4, "s": "( ___ ) 시작해요.", "ok": "3시에", "bad": "3시에서", "mn": "3 цагт эхэлдэг.", "why": "Эхлэх цагийг «에» гэж хэлнэ."}, {"id": 39, "r": 4, "s": "( ___ ) 끝나요.", "ok": "6시에", "bad": "6시에서", "mn": "6 цагт дуусдаг.", "why": "Дуусах цагийг «에» гэж хэлнэ."}, {"id": 40, "r": 4, "s": "( ___ ) 전화해요.", "ok": "나중에", "bad": "나중에서", "mn": "Дараа нь утсаар залгана.", "why": "Цагийг «에» гэж хэлнэ."}, {"id": 41, "r": 5, "s": "( ___ ) 운동해요.", "ok": "공원에서", "bad": "공원에", "mn": "Цэцэрлэгт хүрээлэнд дасгал хийдэг.", "why": "Үйл хөдөл болж буй газар → «에서»."}, {"id": 42, "r": 5, "s": "( ___ ) 요리해요.", "ok": "집에서", "bad": "집에", "mn": "Гэртээ хоол хийдэг.", "why": "Үйл хөдөл болж буй газар → «에서»."}, {"id": 43, "r": 5, "s": "( ___ ) 일해요.", "ok": "회사에서", "bad": "회사에", "mn": "Компанид ажилладаг.", "why": "Ажиллаж буй газар → «에서»."}, {"id": 44, "r": 5, "s": "( ___ ) 공부해요.", "ok": "도서관에서", "bad": "도서관에", "mn": "Номын санд хичээлддэг.", "why": "Хичээл хийж буй газар → «에서»."}, {"id": 45, "r": 5, "s": "( ___ ) 점심을 먹어요.", "ok": "식당에서", "bad": "식당에", "mn": "Цайнд хоол иддэг.", "why": "Хоол идэж буй газар → «에서»."}, {"id": 46, "r": 5, "s": "( ___ ) 과일을 샀어요.", "ok": "가게에서", "bad": "가게에", "mn": "Дэлгүүрээс жимс авсан.", "why": "Худалдан авалт хийсэн газар → «에서»."}, {"id": 47, "r": 5, "s": "( ___ ) 왔어요.", "ok": "한국에서", "bad": "한국에", "mn": "Солонгосоос ирсэн.", "why": "Хаанаас ирсэн (эхлэх цэг) → «에서»."}, {"id": 48, "r": 5, "s": "( ___ ) 내려요.", "ok": "버스에서", "bad": "버스에", "mn": "Автбусаас буудаг.", "why": "Хаанаас бууж байгаа (эхлэх цэг) → «에서»."}, {"id": 49, "r": 5, "s": "친구를 ( ___ ) 기다려요.", "ok": "카페에서", "bad": "카페에", "mn": "Найзаа кафед хүлээж байна.", "why": "Хүлээж буй газар → «에서»."}, {"id": 50, "r": 5, "s": "( ___ ) 태어났어요.", "ok": "몽골에서", "bad": "몽골에", "mn": "Монголд төрсөн.", "why": "Төрсөн газар → «에서»."}, {"id": 51, "r": 6, "s": "( ___ ) 가방이에요.", "ok": "언니의", "bad": "언니에", "mn": "Эгчийн цүнх.", "why": "Хэний цүнх вэ? → харьяалал «의». «언니에» ✗"}, {"id": 52, "r": 6, "s": "( ___ ) 생일이에요.", "ok": "엄마의", "bad": "엄마에", "mn": "Ээжийн төрсөн өдөр.", "why": "Харьяалал → «의»."}, {"id": 53, "r": 6, "s": "( ___ ) 전화번호예요.", "ok": "친구의", "bad": "친구에", "mn": "Найзын утасны дугаар.", "why": "Харьяалал → «의»."}, {"id": 54, "r": 6, "s": "( ___ ) 차예요.", "ok": "아빠의", "bad": "아빠에", "mn": "Аавын машин.", "why": "Харьяалал → «의»."}, {"id": 55, "r": 6, "s": "( ___ ) 방이에요.", "ok": "동생의", "bad": "동생에", "mn": "Дүүгийн өрөө.", "why": "Харьяалал → «의»."}, {"id": 56, "r": 6, "s": "( ___ ) 이름이에요.", "ok": "선생님의", "bad": "선생님에", "mn": "Багшийн нэр.", "why": "Харьяалал → «의»."}, {"id": 57, "r": 6, "s": "( ___ ) 색깔이에요.", "ok": "하늘의", "bad": "하늘에", "mn": "Тэнгэрийн өнгө.", "why": "Харьяалал → «의»."}, {"id": 58, "r": 6, "s": "( ___ ) 음식이에요.", "ok": "한국의", "bad": "한국에", "mn": "Солонгосын хоол.", "why": "Харьяалал → «의»."}, {"id": 59, "r": 6, "s": "( ___ ) 책이에요.", "ok": "할머니의", "bad": "할머니에", "mn": "Эмээгийн ном.", "why": "Харьяалал → «의»."}, {"id": 60, "r": 6, "s": "( ___ ) 회사예요.", "ok": "남편의", "bad": "남편에", "mn": "Нөхрийн компани.", "why": "Харьяалал → «의»."}, {"id": 61, "r": 7, "s": "학교에 ( ___ ) 갔어요.", "ok": "지하철로", "bad": "지하철으로", "mn": "Сургууль руу метроор явсан.", "why": "«지하철» доор «ㄹ» гийгүүлэгчтэй бол «으로» биш «로»! (ㄹ онцгой дүрэм)"}, {"id": 62, "r": 7, "s": "시장에 ( ___ ) 갔어요.", "ok": "택시로", "bad": "택시으로", "mn": "Зах руу таксиар явсан.", "why": "«택시» 받침 × → «로»."}, {"id": 63, "r": 7, "s": "부산에 ( ___ ) 갔어요.", "ok": "기차로", "bad": "기차으로", "mn": "Пусан руу галт тэргээр явсан.", "why": "«기차» 받침 × → «로»."}, {"id": 64, "r": 7, "s": "병원에 ( ___ ) 갔어요.", "ok": "버스로", "bad": "버스으로", "mn": "Эмнэлэг рүү автбусаар явсан.", "why": "«버스» 받침 × → «로»."}, {"id": 65, "r": 7, "s": "( ___ ) 써요.", "ok": "연필로", "bad": "연필으로", "mn": "Харандаагаар бичдэг.", "why": "«연필» доор «ㄹ» гийгүүлэгчтэй → «로» (ㄹ онцгой дүрэм)."}, {"id": 66, "r": 7, "s": "( ___ ) 먹어요.", "ok": "숟가락으로", "bad": "숟가락로", "mn": "Халбагаар иддэг.", "why": "«숟가락» доор «ㄱ» гийгүүлэгчтэй (받침 ○) → «으로»."}, {"id": 67, "r": 7, "s": "( ___ ) 만들어요.", "ok": "손으로", "bad": "손로", "mn": "Гараар хийдэг.", "why": "«손» доор «ㄴ» гийгүүлэгчтэй (받침 ○) → «으로»."}, {"id": 68, "r": 7, "s": "( ___ ) 이사했어요.", "ok": "서울로", "bad": "서울으로", "mn": "Сөүл рүү нүүж ирсэн.", "why": "«서울» доор «ㄹ» гийгүүлэгчтэй → «로» (ㄹ онцгой дүрэм)."}, {"id": 69, "r": 7, "s": "( ___ ) 돌아갔어요.", "ok": "집으로", "bad": "집로", "mn": "Гэр рүүгээ буцаж явсан.", "why": "«집» доор «ㅂ» гийгүүлэгчтэй (받침 ○) → «으로»."}, {"id": 70, "r": 7, "s": "제주도에 ( ___ ) 갔어요.", "ok": "비행기로", "bad": "비행기으로", "mn": "Жэжү арал руу онгоцоор явсан.", "why": "«비행기» 받침 × → «로»."}, {"id": 71, "r": 8, "s": "( ___ ) 만났어요.", "ok": "엄마와", "bad": "엄마과", "mn": "Ээжтэйгээ уулзсан.", "why": "«엄마» 받침 × → «와»."}, {"id": 72, "r": 8, "s": "( ___ ) 같이 가요.", "ok": "친구와", "bad": "친구과", "mn": "Найзтайгаа хамт явна.", "why": "«친구» 받침 × → «와»."}, {"id": 73, "r": 8, "s": "( ___ ) 연필이 있어요.", "ok": "책과", "bad": "책와", "mn": "Ном ба харандаа байна.", "why": "«책» доор «ㄱ» гийгүүлэгчтэй (받침 ○) → «과»."}, {"id": 74, "r": 8, "s": "( ___ ) 사과를 먹어요.", "ok": "수박과", "bad": "수박와", "mn": "Тарвас ба алим иддэг.", "why": "«수박» доор «ㄱ» гийгүүлэгчтэй (받침 ○) → «과»."}, {"id": 75, "r": 8, "s": "( ___ ) 같이 살아요.", "ok": "남편과", "bad": "남편와", "mn": "Нөхөртэйгээ хамт амьдардаг.", "why": "«남편» доор «ㄴ» гийгүүлэгчтэй (받침 ○) → «과»."}, {"id": 76, "r": 8, "s": "( ___ ) 빵을 먹어요.", "ok": "커피와", "bad": "커피과", "mn": "Кофе ба талх иддэг.", "why": "«커피» 받침 × → «와»."}, {"id": 77, "r": 8, "s": "( ___ ) 밥을 먹어요.", "ok": "가족이랑", "bad": "가족랑", "mn": "Гэр бүлтэйгээ хоол иддэг.", "why": "«가족» доор «ㄱ» гийгүүлэгчтэй (받침 ○) → «이랑»."}, {"id": 78, "r": 8, "s": "( ___ ) 영화를 봐요.", "ok": "동생이랑", "bad": "동생랑", "mn": "Дүүтэйгээ кино үздэг.", "why": "«동생» доор «ㅇ» гийгүүлэгчтэй (받침 ○) → «이랑»."}, {"id": 79, "r": 8, "s": "( ___ ) 같이 공부해요.", "ok": "친구랑", "bad": "친구이랑", "mn": "Найзтайгаа хамт хичээлддэг.", "why": "«친구» 받침 × → «랑»."}, {"id": 80, "r": 8, "s": "( ___ ) 이야기했어요.", "ok": "언니랑", "bad": "언니이랑", "mn": "Эгчтэйгээ ярилцсан.", "why": "«언니» 받침 × → «랑»."}, {"id": 81, "r": 9, "s": "( ___ ) 선물을 줬어요.", "ok": "친구한테", "bad": "친구에", "mn": "Найдаа бэлэг өгсөн.", "why": "Хүнд «한테/에게» гэж хэлнэ. «친구에» ✗"}, {"id": 82, "r": 9, "s": "( ___ ) 질문했어요.", "ok": "선생님에게", "bad": "선생님에", "mn": "Багшаас асуулт асуусан.", "why": "Хүнд «에게/한테». «선생님에» ✗"}, {"id": 83, "r": 9, "s": "( ___ ) 선물을 드려요.", "ok": "할머니께", "bad": "할머니한테", "mn": "Эмээдээ бэлэг өгч байна.", "why": "Ахмад хүнд хүндэтгэлтэйгээр «께». (공손하게 말해요)", "hint": "🙇 공손하게 말해요"}, {"id": 84, "r": 9, "s": "( ___ ) 말씀드려요.", "ok": "사장님께", "bad": "사장님한테", "mn": "Захиралдаа хэлж байна.", "why": "Ахмад/даргад хүндэтгэлтэйгээр «께». (공손하게 말해요)", "hint": "🙇 공손하게 말해요"}, {"id": 85, "r": 9, "s": "( ___ ) 숙제를 가르쳐 줬어요.", "ok": "동생에게", "bad": "동생에", "mn": "Дүүдээ гэрийн даалгавар заасан.", "why": "Хүнд «에게/한테». «동생에» ✗"}, {"id": 86, "r": 9, "s": "( ___ ) 이메일을 보냈어요.", "ok": "친구에게", "bad": "친구에", "mn": "Найдаа имэйл илгээсэн.", "why": "Хүнд «에게/한테». «친구에» ✗"}, {"id": 87, "r": 9, "s": "( ___ ) 밥을 줬어요.", "ok": "고양이에게", "bad": "고양이에", "mn": "Муурт хоол өгсөн.", "why": "Хүн, амьтанд «에게/한테». «고양이에» ✗"}, {"id": 88, "r": 9, "s": "( ___ ) 전화했어요.", "ok": "어머니께", "bad": "어머니에", "mn": "Ээж рүү утсаар залгасан.", "why": "Ээж/ахмад хүнд «께». «어머니에» ✗", "hint": "🙇 공손하게 말해요"}, {"id": 89, "r": 9, "s": "( ___ ) 선물을 받았어요.", "ok": "선생님한테", "bad": "선생님에", "mn": "Багшаас бэлэг авсан.", "why": "Хүнээс авахдаа «한테/에게». «선생님에» ✗"}, {"id": 90, "r": 9, "s": "( ___ ) 여쭤봤어요.", "ok": "할아버지께", "bad": "할아버지한테", "mn": "Өвөөгөөс асуусан.", "why": "Ахмад хүнд хүндэтгэлтэйгээр «께». (공손하게 말해요)", "hint": "🙇 공손하게 말해요"}, {"id": 91, "r": 10, "s": "수업은 ( ___ ) 시작해요.", "ok": "9시부터", "bad": "9시까지", "mn": "Хичээл 9 цагаас эхэлдэг.", "why": "Эхлэх цаг → «부터»."}, {"id": 92, "r": 10, "s": "오늘은 ( ___ ) 일해요.", "ok": "6시까지", "bad": "6시부터", "mn": "Өнөөдөр 6 цаг хүртэл ажиллана.", "why": "Дуусах цаг → «까지»."}, {"id": 93, "r": 10, "s": "은행은 ( ___ ) 4시까지 열어요.", "ok": "10시부터", "bad": "10시까지", "mn": "Банк 10 цагаас 4 цаг хүртэл нээлттэй.", "why": "Ард нь «까지» байгаа тул эхлэх цаг → «부터»."}, {"id": 94, "r": 10, "s": "( ___ ) 금요일까지 일해요.", "ok": "월요일부터", "bad": "월요일까지", "mn": "Даваа гаригаас баасан гариг хүртэл ажилладаг.", "why": "Эхлэх өдөр → «부터»."}, {"id": 95, "r": 10, "s": "금요일부터 ( ___ ) 쉬어요.", "ok": "일요일까지", "bad": "일요일부터", "mn": "Баасан гаригаас ням гариг хүртэл амардаг.", "why": "Дуусах өдөр → «까지»."}, {"id": 96, "r": 10, "s": "아침 8시부터 ( ___ ) 가게를 열어요.", "ok": "저녁 10시까지", "bad": "저녁 10시부터", "mn": "Өглөө 8 цагаас орой 10 цаг хүртэл дэлгүүрээ нээдэг.", "why": "Дуусах цаг → «까지»."}, {"id": 97, "r": 10, "s": "( ___ ) 부산까지 4시간 걸려요.", "ok": "서울에서", "bad": "서울까지", "mn": "Сөүлээс Пусан хүртэл 4 цаг явна.", "why": "Газрын эхлэл «에서», төгсгөл «까지». «서울까지 부산까지» ✗"}, {"id": 98, "r": 10, "s": "( ___ ) 회사까지 지하철로 30분 걸려요.", "ok": "집에서", "bad": "집까지", "mn": "Гэрээс компани хүртэл метроор 30 минут явна.", "why": "Газрын эхлэл → «에서» ... «까지»."}, {"id": 99, "r": 10, "s": "점심시간은 ( ___ ) 3시까지예요.", "ok": "1시부터", "bad": "1시까지", "mn": "Цайны цаг 1 цагаас 3 цаг хүртэл.", "why": "Ард нь «까지» байгаа тул эхлэх цаг → «부터»."}, {"id": 100, "r": 10, "s": "( ___ ) 금요일까지 바빠요.", "ok": "내일부터", "bad": "내일까지", "mn": "Маргаашаас баасан гариг хүртэл завгүй.", "why": "Эхлэх өдөр → «부터»."}];
 const LEARNERS = ["Ариунболор эгч", "Энхтуяа эгч", "Оюунаа эгч", "Цэндсүрэн ээж"];
 const STORE_KEY = "korean-particles-quiz-v1";
+const SYNC_URL = "https://script.google.com/macros/s/AKfycbxBj72YxlGoQFIqyqcEKaRIYq-X_7ES8noeOikZH3JLe42IS9rJTZ_8uDJIdc2ZSFOE/exec";
+
+/* 🔥 7 өдрийн чаллэнж — өдөр бүр хичээл + сорил хамт */
+const DAYS = [
+  { d: 1, label: "1-р өдөр", title: "은/는 + 이/가", rules: [1, 2] },
+  { d: 2, label: "2-р өдөр", title: "을/를 + 에", rules: [3, 4] },
+  { d: 3, label: "3-р өдөр", title: "에서 + 의", rules: [5, 6] },
+  { d: 4, label: "4-р өдөр", title: "(으)로", rules: [7] },
+  { d: 5, label: "5-р өдөр", title: "와/과 · (이)랑", rules: [8] },
+  { d: 6, label: "6-р өдөр", title: "에게/한테/께 + 부터~까지", rules: [9, 10] },
+  { d: 7, label: "7-р өдөр", title: "Бүх 100 асуултын их сорил", rules: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }
+];
 
 /* ---------------- helpers ---------------- */
 function esc(s) {
@@ -327,6 +404,24 @@ function sentenceHTML(s) {
 function sentenceSlim(s) {
   return String(s).replace(/\s+/g, " ").trim();
 }
+function cleanName(s) {
+  return String(s || "").replace(/\|/g, "").replace(/\s+/g, " ").trim();
+}
+function dayInfo(d) { return DAYS[(Number(d) || 1) - 1] || DAYS[0]; }
+function dayQs(d) {
+  const rs = dayInfo(d).rules;
+  return QUESTIONS.filter(function (q) { return rs.indexOf(q.r) >= 0; });
+}
+function dayOfRule(r) {
+  for (let i = 0; i < 6; i++) { if (DAYS[i].rules.indexOf(r) >= 0) return DAYS[i].d; }
+  return 7;
+}
+function fmtClock(ts) {
+  const dt = new Date(ts);
+  return ("0" + dt.getHours()).slice(-2) + ":" + ("0" + dt.getMinutes()).slice(-2);
+}
+
+/* ---------------- store ---------------- */
 function loadStore() {
   let st = null;
   try { st = JSON.parse(localStorage.getItem(STORE_KEY)); } catch (e) { st = null; }
@@ -343,29 +438,54 @@ function save() {
 }
 function ensureLearner(name) {
   if (!store.byName[name]) {
-    store.byName[name] = { answers: {}, cur: null, filter: "all", view: "quiz", best: null };
+    store.byName[name] = { answers: {}, cur: null, day: 1, view: "day", best: null, lastDay: 0 };
   }
   const l = store.byName[name];
   if (!l.answers) l.answers = {};
-  if (!l.filter) l.filter = "all";
-  if (!l.view) l.view = "quiz";
+  if (!l.big || typeof l.big !== "object") l.big = {};
+  if (!l.day) {
+    const f = l.filter;
+    if (f && f !== "all" && Number(f) >= 1 && Number(f) <= 10) l.day = dayOfRule(Number(f));
+    else l.day = 1;
+  }
+  if (l.view !== "day" && l.view !== "quiz" && l.view !== "result") l.view = "day";
+  if (!l.resultDay) l.resultDay = l.day;
+  if (typeof l.lastDay !== "number") l.lastDay = 0;
   return l;
 }
 function getLearner() { return store.active ? ensureLearner(store.active) : null; }
-function filteredQs(filter) {
-  if (!filter || filter === "all") return QUESTIONS;
-  return QUESTIONS.filter(function (q) { return String(q.r) === String(filter); });
-}
 function counts(L) {
   const ids = Object.keys(L.answers || {});
   let correct = 0;
   ids.forEach(function (id) { if (L.answers[id] && L.answers[id].ok) correct++; });
   return { answered: ids.length, correct: correct };
 }
+function answersFor(L, d) { return (Number(d) === 7) ? L.big : L.answers; }
+function dayStats(L, d) {
+  const list = dayQs(d);
+  const A = answersFor(L, d);
+  let a = 0, c = 0;
+  list.forEach(function (q) { const x = A[String(q.id)]; if (x) { a++; if (x.ok) c++; } });
+  return { total: list.length, answered: a, correct: c, completed: list.length > 0 && a === list.length };
+}
+function bestTotals(L) {
+  const c = counts(L);
+  const big = dayStats(L, 7);
+  if (big.correct > c.correct) return { correct: big.correct, answered: big.answered };
+  return { correct: c.correct, answered: c.answered };
+}
+function completedDays(L) {
+  const out = [];
+  for (let d = 1; d <= 7; d++) { if (dayStats(L, d).completed) out.push(d); }
+  return out;
+}
+function nextIncompleteDay(L) {
+  for (let d = 1; d <= 6; d++) { if (!dayStats(L, d).completed) return d; }
+  return 7;
+}
 
-/* ---------------- lesson ---------------- */
-function renderLesson() {
-  const el = document.getElementById("tab-lesson");
+/* ---------------- lesson pieces ---------------- */
+function goldenHTML() {
   let h = "";
   h += '<div class="golden">';
   h += '<h2>🥇 АЛТАН ДҮРЭМ — Доороо гийгүүлэгчтэй юу, байхгүй юу?</h2>';
@@ -374,35 +494,45 @@ function renderLesson() {
   h += '<div class="g-box x"><div class="g-title">받침 × — доороо гийгүүлэгчгүй (эгшгээр төгссөн)</div><div class="g-words">나 · 우유 · 택시 · 엄마</div><div class="g-res">→ 는 · 가 · 를 · 와 · 로</div></div>';
   h += '<div class="g-special">⚠️ Онцгой дүрэм: <b>«ㄹ»</b> гийгүүлэгчтэй үг (지하철, 연필, 서울) <b>(으)로</b> биш <b>«로»</b> авна! → 지하철로 ✓</div>';
   h += '</div>';
-
-  h += '<h2 class="sec-title">📖 Гол 10 дүрэм</h2>';
-  RULES.forEach(function (r) {
-    h += '<article class="rule-card" style="--ac:' + r.color + '">';
-    h += '<div class="rule-head"><div class="rule-num">' + r.id + '</div><div><div class="rule-ko">' + esc(r.ko) + '</div><div class="rule-mn">' + esc(r.mn) + '</div></div></div>';
-    h += '<div class="rule-ask">' + esc(r.ask) + '</div>';
-    h += '<div class="formula">';
-    r.formula.forEach(function (f) {
-      h += '<div class="f-box"><span class="f-cap">' + esc(f[0]) + '</span><span class="f-val">' + esc(f[1]) + '</span></div>';
-    });
-    h += '</div>';
-    h += '<div>';
-    r.examples.forEach(function (e) {
-      h += '<div class="ex"><div class="ex-ko">' + esc(e[0]) + '</div><div class="ex-mn">' + esc(e[1]) + '</div></div>';
-    });
-    h += '</div>';
-    h += '<div class="tip"><b>⚠️ Анхаар!</b> ' + esc(r.tip) + '</div>';
-    h += '</article>';
+  return h;
+}
+function ruleCardHTML(r) {
+  let h = "";
+  h += '<article class="rule-card" style="--ac:' + r.color + '">';
+  h += '<div class="rule-head"><div class="rule-num">' + r.id + '</div><div><div class="rule-ko">' + esc(r.ko) + '</div><div class="rule-mn">' + esc(r.mn) + '</div></div></div>';
+  h += '<div class="rule-ask">' + esc(r.ask) + '</div>';
+  h += '<div class="formula">';
+  r.formula.forEach(function (f) {
+    h += '<div class="f-box"><span class="f-cap">' + esc(f[0]) + '</span><span class="f-val">' + esc(f[1]) + '</span></div>';
   });
-
-  h += '<h2 class="sec-title">📋 Товч хүснэгт — 10 дүрэм нэг харцаар</h2>';
+  h += '</div>';
+  h += '<div>';
+  r.examples.forEach(function (e) {
+    h += '<div class="ex"><div class="ex-ko">' + esc(e[0]) + '</div><div class="ex-mn">' + esc(e[1]) + '</div></div>';
+  });
+  h += '</div>';
+  h += '<div class="tip"><b>⚠️ Анхаар!</b> ' + esc(r.tip) + '</div>';
+  h += '</article>';
+  return h;
+}
+function summaryTableHTML() {
+  let h = '<h2 class="sec-title">📋 Товч хүснэгт — 10 дүрэм нэг харцаар</h2>';
   h += '<table class="summary-table"><colgroup><col style="width:27%"><col style="width:18%"><col style="width:18%"><col style="width:37%"></colgroup>';
   h += '<thead><tr><th>Дүрэм</th><th>받침 ○</th><th>받침 ×</th><th>Сана</th></tr></thead><tbody>';
   RULES.forEach(function (r) {
     h += '<tr><td>' + r.id + '. ' + esc(r.ko) + '</td><td class="strong">' + esc(r.sum.o) + '</td><td class="strong">' + esc(r.sum.x) + '</td><td>' + esc(r.sum.note) + '</td></tr>';
   });
   h += '</tbody></table>';
+  return h;
+}
+function renderLesson() {
+  const el = document.getElementById("tab-lesson");
+  let h = goldenHTML();
+  h += '<h2 class="sec-title">📖 Гол 10 дүрэм</h2>';
+  RULES.forEach(function (r) { h += ruleCardHTML(r); });
+  h += summaryTableHTML();
   h += '<p class="table-note">💡 Санамж: «에서» нь үйл хөдөл болж буй газар, «에» нь зүг/цаг/байгаа газар. Хүнд «에» биш «에게 · 한테 · 께».</p>';
-  h += '<button class="big-btn yellow" id="btnGoQuiz" type="button">✍️ Шалгалт өгөх (100 асуулт) →</button>';
+  h += '<button class="big-btn yellow" id="btnGoQuiz" type="button">🔥 7 өдрийн чаллэнж эхлэх →</button>';
   el.innerHTML = h;
   document.getElementById("btnGoQuiz").addEventListener("click", function () { setTab("quiz"); });
 }
@@ -423,11 +553,21 @@ function renderTabs() {
     sec.hidden = !on;
   });
   if (store.tab === "quiz") renderQuizArea();
-  if (store.tab === "board") renderBoard();
+  if (store.tab === "board") loadBoard();
   window.scrollTo(0, 0);
 }
 
 /* ---------------- learner picker ---------------- */
+function pickerSub(L) {
+  if (!L) return "Эхлэх ›";
+  const c = counts(L);
+  if (c.answered === 0) return "1-р өдрөөр эхлэх ›";
+  const nd = nextIncompleteDay(L);
+  const st = dayStats(L, nd);
+  if (st.answered > 0 && !st.completed) return nd + "-р өдөр үргэлжилж байна · " + st.answered + " / " + st.total;
+  if (!st.completed) return nd + "-р өдөр эхлэх ›";
+  return "🏆 " + c.correct + " / 100 · 7 өдөр дууссан";
+}
 function renderPicker() {
   const grid = document.getElementById("learnerGrid");
   const names = LEARNERS.slice();
@@ -435,86 +575,167 @@ function renderPicker() {
   let h = "";
   names.forEach(function (name) {
     const l = store.byName[name];
-    const c = l ? counts(l) : { answered: 0, correct: 0 };
-    const bestC = l && l.best ? l.best.correct : 0;
-    let sub = "Эхлэх ›";
-    if (c.answered > 0 && c.answered < 100) sub = "Үргэлжлүүлэх · " + c.answered + " / 100";
-    else if (c.answered >= 100) sub = "🏆 " + Math.max(bestC, c.correct) + " / 100 · дахин өгөх";
-    else if (bestC > 0) sub = "🏆 " + bestC + " / 100 · дахин өгөх";
-    h += '<button class="learner-btn" type="button" data-name="' + esc(name) + '"><span>' + esc(name) + '</span><span class="sub2">' + esc(sub) + '</span></button>';
+    h += '<button class="learner-btn" type="button" data-name="' + esc(name) + '"><span>' + esc(name) + '</span><span class="sub2">' + esc(pickerSub(l)) + '</span></button>';
   });
   grid.innerHTML = h;
   Array.prototype.forEach.call(grid.querySelectorAll("button"), function (b) {
     b.addEventListener("click", function () { startLearner(b.getAttribute("data-name")); });
   });
+  renderPlan();
+}
+function renderPlan() {
+  const el = document.getElementById("planList");
+  let h = "";
+  DAYS.forEach(function (day) {
+    h += '<div class="plan-row"><span class="plan-day">' + day.label + '</span><span class="plan-topic">' + esc(day.title) + '</span><span class="plan-cnt">' + dayQs(day.d).length + ' асуулт</span></div>';
+  });
+  el.innerHTML = h;
 }
 function startLearner(name) {
-  name = String(name || "").replace(/\|/g, "").replace(/\s+/g, " ").trim();
+  name = cleanName(name);
   if (!name) return;
   store.active = name;
   const L = ensureLearner(name);
-  if (!L.cur) {
-    const list = filteredQs(L.filter);
-    const firstUn = list.find(function (q) { return !L.answers[String(q.id)]; });
-    L.cur = (firstUn || list[0]).id;
+  const curDay = L.day || 1;
+  if (dayStats(L, curDay).completed) {
+    L.day = nextIncompleteDay(L);
   }
+  L.view = "day";
   store.tab = "quiz";
   save();
   renderQuizArea();
+  window.scrollTo(0, 0);
 }
 
 /* ---------------- quiz area switch ---------------- */
 function renderQuizArea() {
   const picker = document.getElementById("picker");
+  const challenge = document.getElementById("challenge");
+  const dayView = document.getElementById("dayView");
   const quiz = document.getElementById("quiz");
   const result = document.getElementById("result");
   const L = getLearner();
   if (!L) {
-    picker.hidden = false; quiz.hidden = true; result.hidden = true;
+    picker.hidden = false; challenge.hidden = true;
     renderPicker();
     return;
   }
+  picker.hidden = true; challenge.hidden = false;
+  document.getElementById("qName").textContent = store.active;
+  document.getElementById("resetConfirm").hidden = true;
+  renderChips(L);
+  updateSyncUI();
   if (L.view === "result") {
-    picker.hidden = true; quiz.hidden = true; result.hidden = false;
+    dayView.hidden = true; quiz.hidden = true; result.hidden = false;
     renderResult();
-  } else {
-    picker.hidden = true; quiz.hidden = false; result.hidden = true;
+  } else if (L.view === "quiz") {
+    dayView.hidden = true; quiz.hidden = false; result.hidden = true;
     renderQuiz();
+  } else {
+    L.view = "day";
+    dayView.hidden = false; quiz.hidden = true; result.hidden = true;
+    renderDayView();
   }
 }
 
-/* ---------------- quiz ---------------- */
+/* ---------------- day chips + day lesson view ---------------- */
 function renderChips(L) {
   const chips = document.getElementById("chips");
-  let h = '<button class="chip' + (L.filter === "all" ? " active" : "") + '" type="button" data-f="all">Бүгд 100</button>';
-  RULES.forEach(function (r) {
-    h += '<button class="chip' + (String(L.filter) === String(r.id) ? " active" : "") + '" type="button" data-f="' + r.id + '">' + r.id + ' ' + esc(r.chip) + '</button>';
+  let h = "";
+  DAYS.forEach(function (day) {
+    const st = dayStats(L, day.d);
+    const active = (L.day || 1) === day.d;
+    h += '<button class="chip' + (active ? " active" : "") + (st.completed ? " done" : "") + '" type="button" role="tab" aria-selected="' + (active ? "true" : "false") + '" data-day="' + day.d + '">' + (st.completed ? "✓ " : "") + day.label + '</button>';
   });
   chips.innerHTML = h;
   Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (b) {
-    b.addEventListener("click", function () {
-      L.filter = b.getAttribute("data-f");
-      const list = filteredQs(L.filter);
-      const firstUn = list.find(function (q) { return !L.answers[String(q.id)]; });
-      L.cur = (firstUn || list[0]).id;
-      L.view = "quiz";
-      save();
-      renderQuiz();
-    });
+    b.addEventListener("click", function () { selectDay(Number(b.getAttribute("data-day"))); });
   });
+  const act = chips.querySelector(".chip.active");
+  if (act) chips.scrollLeft = Math.max(0, act.offsetLeft - (chips.clientWidth - act.offsetWidth) / 2);
 }
+function selectDay(d) {
+  const L = getLearner();
+  if (!L) return;
+  d = Math.min(7, Math.max(1, Number(d) || 1));
+  L.day = d;
+  const list = dayQs(d);
+  const A = answersFor(L, d);
+  const firstUn = list.find(function (q) { return !A[String(q.id)]; });
+  L.cur = (firstUn || list[0]).id;
+  L.view = "day";
+  save();
+  renderQuizArea();
+  window.scrollTo(0, 0);
+}
+function renderDayView() {
+  const L = getLearner();
+  const d = L.day || 1;
+  const day = dayInfo(d);
+  const st = dayStats(L, d);
+  document.getElementById("dayTitle").textContent = day.label + " · " + day.title;
+  let sub = d === 7 ? "100 асуулт · 10 дүрэм бүгд" : st.total + " асуулт · " + day.rules.length + " дүрэм";
+  if (st.completed) sub += " · ✅ Дууссан";
+  else if (st.answered > 0) sub += " · " + st.answered + " / " + st.total + " бөглөсөн";
+  document.getElementById("daySub").textContent = sub;
+
+  let h = "";
+  if (d === 7) {
+    h += goldenHTML();
+    h += summaryTableHTML();
+    h += '<p class="table-note">💡 Санамж: «에서» нь үйл хөдөл болж буй газар, «에» нь зүг/цаг/байгаа газар. Хүнд «에» биш «에게 · 한테 · 께».</p>';
+  } else {
+    day.rules.forEach(function (rid) { h += ruleCardHTML(RULES[rid - 1]); });
+  }
+  document.getElementById("dayLesson").innerHTML = h;
+
+  const btn = document.getElementById("btnDayStart");
+  if (st.completed) {
+    btn.textContent = "📊 " + (d === 7 ? "Их сорилын дүн харах →" : d + "-р өдрийн дүн харах →");
+  } else if (st.answered > 0) {
+    btn.textContent = "✍️ " + (d === 7 ? "Их сорилыг үргэлжлүүлэх" : d + "-р өдрийн сорилыг үргэлжлүүлэх") + " (" + st.answered + " / " + st.total + ") →";
+  } else {
+    btn.textContent = d === 7 ? "✍️ Их сорил 100 асуулт →" : "✍️ " + d + "-р өдрийн сорил эхлэх (" + st.total + " асуулт) →";
+  }
+  document.getElementById("btnSkipLesson").hidden = st.answered === 0;
+  document.getElementById("dayTip").hidden = st.completed;
+}
+function startDayQuiz() {
+  const L = getLearner();
+  if (!L) return;
+  const d = L.day || 1;
+  const st = dayStats(L, d);
+  if (st.completed) {
+    L.resultDay = d;
+    L.view = "result";
+    save();
+    renderQuizArea();
+    window.scrollTo(0, 0);
+    return;
+  }
+  const list = dayQs(d);
+  const A = answersFor(L, d);
+  const firstUn = list.find(function (q) { return !A[String(q.id)]; });
+  L.cur = (firstUn || list[0]).id;
+  L.view = "quiz";
+  save();
+  renderQuizArea();
+  window.scrollTo(0, 0);
+}
+
+/* ---------------- quiz ---------------- */
 function renderQuiz() {
   const L = getLearner();
-  const name = store.active;
-  document.getElementById("qName").textContent = name;
+  const d = L.day || 1;
+  const day = dayInfo(d);
   document.getElementById("resetConfirm").hidden = true;
-  renderChips(L);
 
-  const list = filteredQs(L.filter);
+  const list = dayQs(d);
+  const A = answersFor(L, d);
   let idx = -1;
   for (let i = 0; i < list.length; i++) { if (String(list[i].id) === String(L.cur)) { idx = i; break; } }
   if (idx < 0) {
-    const firstUn = list.find(function (q) { return !L.answers[String(q.id)]; });
+    const firstUn = list.find(function (q) { return !A[String(q.id)]; });
     idx = firstUn ? list.indexOf(firstUn) : 0;
     L.cur = list[idx].id;
   }
@@ -529,7 +750,7 @@ function renderQuiz() {
   document.getElementById("qSentence").innerHTML = sentenceHTML(q.s);
   document.getElementById("qMn").textContent = q.mn;
 
-  const ans = L.answers[String(q.id)] || null;
+  const ans = A[String(q.id)] || null;
   const opts = (q.id % 2 === 1) ? [q.ok, q.bad] : [q.bad, q.ok];
   const optsEl = document.getElementById("opts");
   let oh = "";
@@ -566,43 +787,59 @@ function renderQuiz() {
   }
 
   const c = counts(L);
-  document.getElementById("progPos").textContent = (idx + 1) + " / " + list.length + (L.filter === "all" ? "" : "  (" + rule.ko + ")");
-  document.getElementById("progAll").textContent = "Нийт " + c.answered + " / 100";
+  const stq = dayStats(L, d);
+  document.getElementById("progPos").textContent = day.label + " · " + (idx + 1) + " / " + list.length;
+  document.getElementById("progAll").textContent = d === 7 ? ("Зөв: " + stq.correct + " / 100") : ("Нийт " + c.answered + " / 100");
   document.getElementById("progFill").style.width = Math.round(((idx + 1) / list.length) * 100) + "%";
 }
 function chooseOpt(optText) {
   const L = getLearner();
   if (!L) return;
-  const list = filteredQs(L.filter);
+  const d = L.day || 1;
+  const list = dayQs(d);
+  const A = answersFor(L, d);
   const q = list.filter(function (x) { return String(x.id) === String(L.cur); })[0];
   if (!q) return;
-  if (L.answers[String(q.id)]) return;
-  L.answers[String(q.id)] = { pick: optText, ok: optText === q.ok };
+  if (A[String(q.id)]) return;
+  A[String(q.id)] = { pick: optText, ok: optText === q.ok, day: d };
   const c = counts(L);
-  if (!L.best || c.correct > L.best.correct) {
-    L.best = { correct: c.correct, answered: c.answered, at: Date.now() };
+  const bigNow = dayStats(L, 7);
+  const bestNow = Math.max(c.correct, bigNow.correct);
+  if (!L.best || bestNow > L.best.correct) {
+    L.best = { correct: bestNow, answered: c.correct >= bigNow.correct ? c.answered : bigNow.answered, at: Date.now() };
   }
+  L.lastDay = d;
+  const st = dayStats(L, d);
   save();
   renderQuiz();
   const fbEl = document.getElementById("feedback");
   if (fbEl && !fbEl.hidden) {
     try { fbEl.scrollIntoView({ behavior: "smooth", block: "end" }); } catch (e) { fbEl.scrollIntoView(false); }
   }
+  if (st.completed) {
+    renderChips(L);
+    syncNow(false);
+  } else {
+    scheduleSync(2000);
+  }
 }
 function nextQuestion() {
   const L = getLearner();
-  const list = filteredQs(L.filter);
+  const d = L.day || 1;
+  const list = dayQs(d);
   let idx = -1;
   for (let i = 0; i < list.length; i++) { if (String(list[i].id) === String(L.cur)) { idx = i; break; } }
   if (idx >= list.length - 1) {
+    L.resultDay = d;
     L.view = "result";
+    save();
+    renderQuizArea();
+    window.scrollTo(0, 0);
+    syncNow(false);
   } else {
     L.cur = list[idx + 1].id;
-  }
-  save();
-  renderQuizArea();
-  if (L.view === "result") window.scrollTo(0, 0);
-  else {
+    save();
+    renderQuizArea();
     const card = document.getElementById("qCard");
     try { card.scrollIntoView({ block: "start" }); } catch (e) { window.scrollTo(0, 0); }
   }
@@ -614,32 +851,35 @@ function dateStr() {
     const s = new Date().toLocaleString("sv-SE", { timeZone: "Asia/Seoul" });
     return s.slice(0, 16);
   } catch (e) {
-    const d = new Date();
-    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) + " " + ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2);
+    const dt = new Date();
+    return dt.getFullYear() + "-" + ("0" + (dt.getMonth() + 1)).slice(-2) + "-" + ("0" + dt.getDate()).slice(-2) + " " + ("0" + dt.getHours()).slice(-2) + ":" + ("0" + dt.getMinutes()).slice(-2);
   }
 }
-function ruleStats(L) {
-  return RULES.map(function (r) {
+function ruleStats(L, only, day) {
+  const A = answersFor(L, day || 1);
+  return RULES.filter(function (r) { return !only || only.indexOf(r.id) >= 0; }).map(function (r) {
     let a = 0, c = 0;
     QUESTIONS.forEach(function (q) {
       if (q.r !== r.id) return;
-      const ans = L.answers[String(q.id)];
+      const ans = A[String(q.id)];
       if (ans) { a++; if (ans.ok) c++; }
     });
     return { r: r, answered: a, correct: c };
   });
 }
-function missedList(L) {
+function missedList(L, only, day) {
+  const A = answersFor(L, day || 1);
   const out = [];
   QUESTIONS.forEach(function (q) {
-    const ans = L.answers[String(q.id)];
+    if (only && only.indexOf(q.r) < 0) return;
+    const ans = A[String(q.id)];
     if (ans && !ans.ok) out.push({ q: q, ans: ans });
   });
   return out;
 }
 function scoreMessage(answered, correct, pct) {
   if (answered === 0) return "🌱 Эхлээд шалгалтаа эхлээрэй!";
-  if (answered === 100 && correct === 100) return "🎉 Бүгд зөв! Гайхалтай! Та 100 оноо авлаа!";
+  if (pct === 100) return "🎉 Бүгд зөв! Гайхалтай! Та 100 оноо авлаа!";
   if (pct >= 90) return "🌟 Гайхалтай! Та бараг төгс мэднэ!";
   if (pct >= 70) return "👏 Маш сайн! Жаахан давтвал төгс болно!";
   if (pct >= 50) return "💪 Сайн байна! Алдсан асуултаа дахин үзээд дахин оролдоорой!";
@@ -648,17 +888,22 @@ function scoreMessage(answered, correct, pct) {
 function buildSummary() {
   const L = getLearner();
   const name = store.active;
+  const d = L.resultDay || L.day || 1;
+  const day = dayInfo(d);
+  const st = dayStats(L, d);
   const c = counts(L);
-  const pct = c.answered ? Math.round((c.correct / c.answered) * 100) : 0;
-  const rs = ruleStats(L);
-  const missed = missedList(L);
+  const pct = st.answered ? Math.round((st.correct / st.answered) * 100) : 0;
+  const rs = ruleStats(L, d === 7 ? null : day.rules, d);
+  const missed = missedList(L, d === 7 ? null : day.rules, d);
+  const best = bestTotals(L);
   const lines = [];
-  lines.push("📚 Солонгос хэлний тийн ялгал — Шалгалтын дүн");
+  lines.push("📚 Солонгос хэлний тийн ялгал — 🔥 7 өдрийн чаллэнж");
   lines.push("Нэр: " + name);
-  lines.push("Оноо: " + c.correct + " / " + (c.answered === 100 ? 100 : c.answered) + " (" + pct + "%)");
+  lines.push("Өдөр: " + day.label + " · " + day.title);
+  lines.push("Оноо: " + st.correct + " / " + (st.answered === st.total ? st.total : st.answered) + " (" + pct + "%)");
   lines.push("Огноо: " + dateStr());
-  lines.push("Бөглөсөн: " + c.answered + " / 100");
-  lines.push("SCORE|" + name + "|" + c.correct + "|" + c.answered);
+  lines.push("Бөглөсөн: " + st.answered + " / " + st.total + " · Нийт: " + c.correct + " / 100");
+  lines.push("SCORE|" + name + "|" + best.correct + "|" + best.answered);
   lines.push("━━━━━━━━━━━━━━━━");
   lines.push("📊 Тийн ялгал тус бүр:");
   rs.forEach(function (s, i) {
@@ -673,42 +918,55 @@ function buildSummary() {
       lines.push("   Таны хариу: " + m.ans.pick + " ❌ | Зөв хариу: " + m.q.ok + " ✅");
     });
   } else {
-    lines.push(c.answered ? "🎉 Алдсан асуулт алга! Бүгд зөв!" : "Одоогоор алдсан асуулт алга.");
+    lines.push(st.answered ? "🎉 Алдсан асуулт алга! Бүгд зөв!" : "Одоогоор алдсан асуулт алга.");
   }
   return lines.join("\n");
 }
 function renderResult() {
   const L = getLearner();
   const name = store.active;
+  const d = L.resultDay || L.day || 1;
+  const day = dayInfo(d);
+  const st = dayStats(L, d);
   const c = counts(L);
-  const pct = c.answered ? Math.round((c.correct / c.answered) * 100) : 0;
+  const pct = st.answered ? Math.round((st.correct / st.answered) * 100) : 0;
   document.getElementById("retryConfirm").hidden = true;
   document.getElementById("copyBanner").hidden = true;
+  document.getElementById("copyDetails").open = false;
 
-  document.getElementById("resName").textContent = "📋 Шалгалтын дүн";
-  document.getElementById("resScore").textContent = name + " — " + c.correct + " / " + (c.answered === 100 ? 100 : c.answered) + " (" + pct + "%)";
+  document.getElementById("resName").textContent = "📋 " + (d === 7 ? "Их сорилын дүн" : d + "-р өдрийн дүн");
+  document.getElementById("resScore").textContent = name + " — " + st.correct + " / " + (st.answered === st.total ? st.total : st.answered) + " (" + pct + "%)";
   let sub;
-  if (c.answered === 0) sub = "Одоогоор хариулсан асуулт алга";
-  else if (c.answered === 100) sub = "100 асуулт бүгдийг бөглөсөн 🎯";
-  else sub = "Бөглөсөн: " + c.answered + " / 100 асуулт — үргэлжлүүлж болно";
+  if (st.answered === 0) sub = "Одоогоор хариулсан асуулт алга";
+  else if (st.answered === st.total) sub = st.total + " асуулт бүгдийг бөглөсөн 🎯" + (d === 7 ? "" : " · Нийт " + c.correct + " / 100");
+  else sub = "Бөглөсөн: " + st.answered + " / " + st.total + " асуулт — үргэлжлүүлж болно" + (d === 7 ? "" : " · Нийт " + c.correct + " / 100");
   document.getElementById("resSub").textContent = sub;
-  document.getElementById("resMsg").textContent = scoreMessage(c.answered, c.correct, pct);
 
-  const rs = ruleStats(L);
-  let bh = '<h2 class="sec-title">📊 Тийн ялгал тус бүрийн оноо</h2>';
-  rs.forEach(function (s, i) {
+  const cd = completedDays(L);
+  let msg = scoreMessage(st.answered, st.correct, pct);
+  if (d === 7 && cd.length === 7 && st.answered === 100) msg = "🎉 7 өдрийн чаллэнж бүрэн дууслаа! Гайхалтай!";
+  document.getElementById("resMsg").textContent = msg;
+
+  let dh = "";
+  for (let i = 1; i <= 7; i++) dh += '<span class="d-badge' + (cd.indexOf(i) >= 0 ? " lit" : "") + '">' + i + '</span>';
+  document.getElementById("resDays").innerHTML = dh;
+  document.getElementById("resSync").textContent = syncBadgeText();
+
+  const rs = ruleStats(L, d === 7 ? null : day.rules, d);
+  let bh = '<h2 class="sec-title">📊 ' + (d === 7 ? "Тийн ялгал тус бүрийн оноо" : "Энэ өдрийн дүрмүүд") + '</h2>';
+  rs.forEach(function (s) {
     const w = Math.round((s.correct / 10) * 100);
     const val = s.answered === 10 ? (s.correct + " / 10") : (s.correct + " / " + s.answered + (s.answered === 0 ? " (бөглөөгүй)" : ""));
-    bh += '<div class="brk-row"><div class="brk-top"><span>' + (i + 1) + ". " + esc(s.r.ko) + ' — ' + esc(s.r.chip) + '</span><span>' + val + '</span></div><div class="brk-bar"><div class="brk-fill" style="width:' + w + '%;background:' + s.r.color + '"></div></div></div>';
+    bh += '<div class="brk-row"><div class="brk-top"><span>' + s.r.id + ". " + esc(s.r.ko) + ' — ' + esc(s.r.chip) + '</span><span>' + val + '</span></div><div class="brk-bar"><div class="brk-fill" style="width:' + w + '%;background:' + s.r.color + '"></div></div></div>';
   });
   document.getElementById("resBreak").innerHTML = bh;
 
-  const missed = missedList(L);
+  const missed = missedList(L, d === 7 ? null : day.rules, d);
   let mh = '<h2 class="sec-title">❌ Алдсан асуултууд</h2>';
   if (missed.length === 0) {
-    mh += '<div class="all-ok">' + (c.answered ? "🎉 Бүгд зөв! Гайхалтай!" : "Одоогоор алдсан асуулт алга.") + '</div>';
+    mh += '<div class="all-ok">' + (st.answered ? "🎉 Бүгд зөв! Гайхалтай!" : "Одоогоор алдсан асуулт алга.") + '</div>';
   } else {
-    missed.forEach(function (m, i) {
+    missed.forEach(function (m) {
       const r = RULES[m.q.r - 1];
       mh += '<div class="miss-item"><span class="miss-rule">' + esc(r.chip) + '</span>';
       mh += '<div class="miss-sent">' + sentenceHTML(m.q.s) + '</div>';
@@ -718,6 +976,16 @@ function renderResult() {
     });
   }
   document.getElementById("resMissed").innerHTML = mh;
+
+  const btnNextDay = document.getElementById("btnNextDay");
+  if (d < 7) {
+    btnNextDay.hidden = false;
+    btnNextDay.textContent = "➡️ Дараагийн өдөр: " + (d + 1) + "-р өдөр · " + dayInfo(d + 1).title + " →";
+  } else {
+    btnNextDay.hidden = true;
+  }
+  document.getElementById("btnRetry").textContent = "🔄 " + (d === 7 ? "Их сорилыг дахин өгөх" : d + "-р өдрийг дахин өгөх");
+  document.getElementById("btnBackDay").textContent = "← " + d + "-р өдрийн хичээл рүү буцах";
 
   document.getElementById("copyBox").value = buildSummary();
 }
@@ -747,43 +1015,201 @@ function copySummary() {
     finish(ok2);
   }
 }
-function resetLearner() {
+function resetAll() {
   const L = getLearner();
   if (!L) return;
   L.answers = {};
+  L.big = {};
   L.cur = null;
-  L.filter = "all";
+  L.day = 1;
+  L.resultDay = 1;
+  L.view = "day";
+  L.lastDay = 0;
+  save();
+  renderQuizArea();
+  window.scrollTo(0, 0);
+  scheduleSync(600);
+}
+function resetDay() {
+  const L = getLearner();
+  if (!L) return;
+  const d = L.resultDay || L.day || 1;
+  if (d === 7) {
+    L.big = {};
+  } else {
+    dayQs(d).forEach(function (q) { delete L.answers[String(q.id)]; });
+  }
+  const list = dayQs(d);
+  const A = answersFor(L, d);
+  const firstUn = list.find(function (q) { return !A[String(q.id)]; });
+  L.day = d;
+  L.cur = (firstUn || list[0]).id;
   L.view = "quiz";
   save();
   renderQuizArea();
   window.scrollTo(0, 0);
+  scheduleSync(600);
 }
 
-/* ---------------- leaderboard ---------------- */
-function boardEntries() {
-  const names = [];
-  LEARNERS.forEach(function (n) { if (names.indexOf(n) < 0) names.push(n); });
-  Object.keys(store.byName).forEach(function (n) { if (names.indexOf(n) < 0) names.push(n); });
-  Object.keys(store.ext).forEach(function (n) { if (names.indexOf(n) < 0) names.push(n); });
-  const arr = names.map(function (name, i) {
-    const l = store.byName[name];
-    const localBest = l && l.best ? l.best : null;
-    const extBest = store.ext[name] || null;
-    let src = null, best = null;
-    if (localBest && extBest) {
-      if (localBest.correct >= extBest.correct) { best = localBest; src = "local"; }
-      else { best = extBest; src = "ext"; }
-    } else if (localBest) { best = localBest; src = "local"; }
-    else if (extBest) { best = extBest; src = "ext"; }
-    const correct = best ? best.correct : 0;
-    const answered = best ? best.answered : 0;
-    const pct = answered ? Math.round((correct / answered) * 100) : 0;
-    return { name: name, correct: correct, answered: answered, pct: pct, src: src, has: !!best, order: i };
+/* ---------------- ☁️ live sync (Google Apps Script web app) ---------------- */
+let syncTimer = null;
+let syncBusy = false;
+let syncQueued = false;
+let syncState = { ok: null, at: 0 };
+let boardRemote = null;
+
+function syncBadgeText() {
+  if (!SYNC_URL) return "📴 Офлайн — оноо энэ утсанд хадгалагдана";
+  if (syncBusy) return "⏳ Синк хийж байна…";
+  if (syncState.ok === true) return "☁️ Амьд самбар холбоотой · " + fmtClock(syncState.at) + " хадгаллаа";
+  if (syncState.ok === "sent") return "☁️ Илгээгдлээ · " + fmtClock(syncState.at);
+  if (syncState.ok === false) return "⚠️ Синк амжилтгүй — дахин «☁️ Оноогоо илгээх» дарна уу";
+  if (store.lastSync) return "☁️ Амьд самбар холбоотой · сүүлд " + fmtClock(store.lastSync);
+  return "☁️ Амьд самбар холбоотой";
+}
+function updateSyncUI() {
+  const txt = syncBadgeText();
+  const line = document.getElementById("syncLine");
+  if (line) {
+    line.textContent = txt;
+    line.className = "sync-line" + (txt.indexOf("⚠️") === 0 ? " warn" : (txt.indexOf("📴") === 0 ? " off" : ""));
+  }
+  const rs = document.getElementById("resSync");
+  if (rs) rs.textContent = txt;
+  const bs = document.getElementById("btnSync");
+  if (bs) bs.disabled = !!syncBusy || !SYNC_URL;
+}
+function scheduleSync(ms) {
+  if (!SYNC_URL) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(function () { syncNow(false); }, ms || 2000);
+}
+function buildPayload() {
+  if (!store.active || !SYNC_URL) return null;
+  const L = getLearner();
+  if (!L) return null;
+  const c = counts(L);
+  const big = dayStats(L, 7);
+  const best = bestTotals(L);
+  const notes = [];
+  for (let d = 1; d <= 6; d++) {
+    const st = dayStats(L, d);
+    if (st.answered > 0) notes.push("d" + d + ":" + st.correct + "/" + st.total);
+  }
+  if (big.answered > 0) notes.push("d7:" + big.correct + "/" + big.total);
+  return {
+    name: store.active,
+    day: L.lastDay || L.day || 0,
+    correct: best.correct,
+    answered: best.answered,
+    total_q: 100,
+    completed_days: completedDays(L),
+    note: notes.join(" ")
+  };
+}
+function postScore(payload) {
+  // text/plain → simple request (no CORS preflight). no-cors: response is opaque; Apps Script doPost runs.
+  return fetch(SYNC_URL, {
+    method: "POST",
+    mode: "no-cors",
+    cache: "no-store",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify(payload)
   });
+}
+function fetchScores() {
+  return fetch(SYNC_URL + (SYNC_URL.indexOf("?") >= 0 ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (j) { return Array.isArray(j) ? j : (j && j.learners) ? j.learners : []; });
+}
+function verifySync(payload, attempt) {
+  return new Promise(function (resolve) { setTimeout(resolve, attempt === 0 ? 1000 : 1600); })
+    .then(function () { return fetchScores(); })
+    .then(function (list) {
+      boardRemote = list;
+      const me = list.filter(function (x) { return x.name === payload.name; })[0];
+      const ok = !!(me && me.correct >= payload.correct && me.answered >= payload.answered);
+      if (ok) {
+        syncState = { ok: true, at: Date.now() };
+        store.lastSync = Date.now();
+        store.lastSyncName = payload.name;
+        save();
+        updateSyncUI();
+        if (store.tab === "board") renderBoard();
+        return true;
+      }
+      if (attempt < 2) return verifySync(payload, attempt + 1);
+      syncState = { ok: "sent", at: Date.now() };
+      updateSyncUI();
+      return false;
+    })
+    .catch(function () {
+      syncState = { ok: "sent", at: Date.now() };
+      updateSyncUI();
+      return false;
+    });
+}
+function syncNow(manual) {
+  if (!SYNC_URL) { updateSyncUI(); return Promise.resolve(false); }
+  const payload = buildPayload();
+  if (!payload) return Promise.resolve(false);
+  if (syncBusy) { syncQueued = true; return Promise.resolve(false); }
+  clearTimeout(syncTimer);
+  syncBusy = true;
+  syncState.ok = null;
+  updateSyncUI();
+  return postScore(payload).then(
+    function () { return verifySync(payload, 0); },
+    function () { syncState = { ok: false, at: Date.now() }; return false; }
+  ).then(function (res) {
+    syncBusy = false;
+    updateSyncUI();
+    if (syncQueued) { syncQueued = false; syncNow(false); }
+    return res;
+  });
+}
+
+/* ---------------- 🏆 live leaderboard ---------------- */
+function boardEntries() {
+  const map = {};
+  (boardRemote || []).forEach(function (r) {
+    if (!r || !r.name) return;
+    map[r.name] = {
+      name: r.name,
+      day: Number(r.day) || 0,
+      correct: Number(r.correct) || 0,
+      answered: Number(r.answered) || 0,
+      completed: Array.isArray(r.completed_days) ? r.completed_days.map(Number) : [],
+      updated_at: r.updated_at || "",
+      note: r.note || "",
+      src: "sheet"
+    };
+  });
+  LEARNERS.forEach(function (n) {
+    if (!map[n]) map[n] = { name: n, day: 0, correct: 0, answered: 0, completed: [], updated_at: "", note: "", src: "none" };
+  });
+  Object.keys(store.byName).forEach(function (n) {
+    const L = ensureLearner(n);
+    const c = bestTotals(L);
+    const cd = completedDays(L);
+    if (!map[n]) {
+      if (c.answered > 0 || cd.length) {
+        map[n] = { name: n, day: L.lastDay || L.day || 0, correct: c.correct, answered: c.answered, completed: cd, updated_at: "", note: "", src: "local" };
+      }
+    } else if (map[n].src === "sheet" && c.answered > 0 && c.correct > map[n].correct) {
+      map[n].correct = c.correct;
+      map[n].answered = c.answered;
+      map[n].completed = cd;
+      map[n].localAhead = true;
+    }
+  });
+  const arr = Object.keys(map).map(function (k) { return map[k]; });
   arr.sort(function (a, b) {
     if (b.correct !== a.correct) return b.correct - a.correct;
-    if (b.pct !== a.pct) return b.pct - a.pct;
-    return a.order - b.order;
+    if (b.answered !== a.answered) return b.answered - a.answered;
+    const ai = LEARNERS.indexOf(a.name);
+    const bi = LEARNERS.indexOf(b.name);
+    return (ai < 0 ? 99 : ai) - (bi < 0 ? 99 : bi);
   });
   return arr;
 }
@@ -793,67 +1219,52 @@ function renderBoard() {
   const medals = ["🥇", "🥈", "🥉"];
   let h = "";
   entries.forEach(function (e, i) {
-    const medal = (e.has && e.correct > 0) ? (medals[i] || (i + 1)) : (i + 1);
+    const has = e.correct > 0 || e.answered > 0;
+    const medal = has ? (medals[i] || String(i + 1)) : String(i + 1);
     const w = Math.max(0, Math.min(100, e.correct));
-    const tag = e.src === "local" ? "📱 энэ утас" : (e.src === "ext" ? "📥 нэмсэн оноо" : "Одоогоор оноо алга");
-    const sub = e.has ? (e.answered ? (e.pct + "% · " + e.answered + " асуултад хариулсан") : "") : "";
-    h += '<div class="board-row' + (i === 0 && e.has && e.correct > 0 ? " top1" : "") + '">';
+    let badges = "";
+    for (let d = 1; d <= 7; d++) {
+      badges += '<span class="d-badge' + (e.completed.indexOf(d) >= 0 ? " lit" : "") + '">' + d + '</span>';
+    }
+    let tag = "Одоогоор оноо алга";
+    if (has) {
+      const parts = [];
+      if (e.day) parts.push(e.day + "-р өдөр");
+      parts.push(e.answered + " асуултад хариулсан");
+      if (e.updated_at) parts.push("🕒 " + String(e.updated_at).slice(11, 16));
+      tag = parts.join(" · ");
+      if (e.src === "local") tag = "📱 энэ утас · синк хүлээж байна · " + tag;
+      else if (e.localAhead) tag = "⏳ синк хийгдэж байна · " + tag;
+    }
+    h += '<div class="board-row' + (i === 0 && has ? " top1" : "") + '">';
     h += '<div class="medal">' + medal + '</div>';
-    h += '<div class="board-main"><div class="board-name">' + esc(e.name) + '</div><div class="board-tag">' + tag + (sub ? " · " + sub : "") + '</div><div class="board-bar"><div class="board-fill" style="width:' + w + '%"></div></div></div>';
+    h += '<div class="board-main"><div class="board-name">' + esc(e.name) + '</div>';
+    h += '<div class="board-days" aria-label="дууссан өдрүүд">' + badges + '</div>';
+    h += '<div class="board-bar"><div class="board-fill" style="width:' + w + '%"></div></div>';
+    h += '<div class="board-tag">' + esc(tag) + '</div></div>';
     h += '<div class="board-score">' + e.correct + '<small> / 100</small></div>';
     h += '</div>';
   });
   list.innerHTML = h;
-
-  // manual name chips
-  const manNames = document.getElementById("manNames");
-  if (!manNames.getAttribute("data-built")) {
-    let mh = "";
-    LEARNERS.forEach(function (n) {
-      mh += '<button class="man-chip" type="button" data-name="' + esc(n) + '">' + esc(n) + '</button>';
-    });
-    manNames.innerHTML = mh;
-    manNames.setAttribute("data-built", "1");
-    Array.prototype.forEach.call(manNames.querySelectorAll(".man-chip"), function (b) {
-      b.addEventListener("click", function () {
-        Array.prototype.forEach.call(manNames.querySelectorAll(".man-chip"), function (x) { x.classList.remove("active"); });
-        b.classList.add("active");
-        document.getElementById("manCustom").value = "";
-      });
-    });
-  }
 }
-function showMsg(id, text, isErr) {
-  const el = document.getElementById(id);
-  el.hidden = false;
+function setBoardStatus(text, cls) {
+  const el = document.getElementById("boardStatus");
   el.textContent = text;
-  el.className = "add-msg" + (isErr ? " err" : "");
+  el.className = "board-status" + (cls ? " " + cls : "");
 }
-function addExternal(name, correct, answered) {
-  name = String(name || "").replace(/\|/g, "").replace(/\s+/g, " ").trim();
-  if (!name) return false;
-  correct = Math.round(Number(correct));
-  answered = Math.round(Number(answered));
-  if (!isFinite(correct) || !isFinite(answered)) return false;
-  if (correct < 0 || correct > 100) return false;
-  if (answered <= 0 || answered > 100) answered = 100;
-  if (correct > answered) return false;
-  const prev = store.ext[name];
-  const localEntry = store.byName[name];
-  const localBest = localEntry && localEntry.best ? localEntry.best.correct : -1;
-  const curBest = Math.max(localBest, prev ? prev.correct : -1);
-  if (correct <= curBest) {
-    return { name: name, correct: curBest, kept: true };
-  }
-  store.ext[name] = { correct: correct, answered: answered, at: Date.now() };
-  save();
+function loadBoard() {
   renderBoard();
-  return { name: name, correct: correct };
-}
-function parsePaste(text) {
-  const m = String(text || "").match(/SCORE\s*\|\s*([^|\n]+?)\s*\|\s*(\d{1,3})\s*\|\s*(\d{1,3})/);
-  if (m) return { name: m[1].trim(), correct: Number(m[2]), answered: Number(m[3]) };
-  return null;
+  if (!SYNC_URL) { setBoardStatus("📴 Офлайн — энэ утсан дээрх оноог харуулж байна", "warn"); return; }
+  setBoardStatus("⏳ Шинэчилж байна…", "loading");
+  fetchScores().then(function (list) {
+    boardRemote = list;
+    renderBoard();
+    const newest = list.reduce(function (m, r) { return (r.updated_at && r.updated_at > m) ? r.updated_at : m; }, "");
+    setBoardStatus("☁️ Амьд самбар холбоотой" + (newest ? " · сүүлийн оноо " + String(newest).slice(11, 16) : "") + " · 🔄 " + fmtClock(Date.now()), "");
+  }).catch(function () {
+    renderBoard();
+    setBoardStatus("📴 Офлайн — самбарт холбогдож чадсангүй. Энэ утсан дээрх оноог харуулж байна.", "warn");
+  });
 }
 
 /* ---------------- events ---------------- */
@@ -863,7 +1274,7 @@ function bindEvents() {
   });
   document.getElementById("btnCustomGo").addEventListener("click", function () {
     const v = document.getElementById("customName").value;
-    if (!v.trim()) { document.getElementById("customName").focus(); return; }
+    if (!cleanName(v)) { document.getElementById("customName").focus(); return; }
     startLearner(v);
   });
   document.getElementById("btnSwitch").addEventListener("click", function () {
@@ -873,69 +1284,49 @@ function bindEvents() {
     renderQuizArea();
     window.scrollTo(0, 0);
   });
-  document.getElementById("btnSend").addEventListener("click", function () {
-    const L = getLearner();
-    if (!L) return;
-    L.view = "result";
-    save();
-    renderQuizArea();
-    window.scrollTo(0, 0);
-  });
+  document.getElementById("btnSync").addEventListener("click", function () { syncNow(true); });
   document.getElementById("btnNext").addEventListener("click", nextQuestion);
+  document.getElementById("btnDayStart").addEventListener("click", startDayQuiz);
+  document.getElementById("btnSkipLesson").addEventListener("click", startDayQuiz);
   document.getElementById("btnReset").addEventListener("click", function () {
-    const L = getLearner();
-    document.getElementById("resetConfirmText").textContent = "⚠️ " + store.active + "-ийн бүх хариултыг устгаж, эхнээс эхлүүлэх үү? (🏆 дээд оноо хэвээр үлдэнэ.)";
+    document.getElementById("resetConfirmText").textContent = "⚠️ " + store.active + "-ийн бүх хариултыг (7 өдрийн) устгаж, эхнээс эхлүүлэх үү? (🏆 дээд оноо хэвээр үлдэнэ.)";
     document.getElementById("resetConfirm").hidden = false;
   });
   document.getElementById("btnResetNo").addEventListener("click", function () {
     document.getElementById("resetConfirm").hidden = true;
   });
-  document.getElementById("btnResetYes").addEventListener("click", resetLearner);
-  document.getElementById("btnBackQuiz").addEventListener("click", function () {
+  document.getElementById("btnResetYes").addEventListener("click", resetAll);
+  document.getElementById("btnNextDay").addEventListener("click", function () {
     const L = getLearner();
     if (!L) return;
-    L.view = "quiz";
+    const d = L.resultDay || L.day || 1;
+    if (d < 7) selectDay(d + 1);
+  });
+  document.getElementById("btnBoardFromResult").addEventListener("click", function () { setTab("board"); });
+  document.getElementById("btnBackDay").addEventListener("click", function () {
+    const L = getLearner();
+    if (!L) return;
+    L.view = "day";
     save();
     renderQuizArea();
     window.scrollTo(0, 0);
   });
   document.getElementById("btnRetry").addEventListener("click", function () {
-    document.getElementById("retryConfirmText").textContent = "⚠️ " + store.active + "-ийн бүх хариултыг устгаж, дахин эхлүүлэх үү? (🏆 дээд оноо хэвээр үлдэнэ.)";
+    const L = getLearner();
+    const d = L ? (L.resultDay || L.day || 1) : 1;
+    const st = L ? dayStats(L, d) : { total: 0 };
+    document.getElementById("retryConfirmText").textContent = "⚠️ " + d + "-р өдрийн " + st.total + " хариултыг устгаж, дахин эхлүүлэх үү? (Бусад өдрийн хариулт хэвээр үлдэнэ. 🏆 дээд оноо хэвээр үлдэнэ.)";
     document.getElementById("retryConfirm").hidden = false;
   });
   document.getElementById("btnRetryNo").addEventListener("click", function () {
     document.getElementById("retryConfirm").hidden = true;
   });
-  document.getElementById("btnRetryYes").addEventListener("click", resetLearner);
+  document.getElementById("btnRetryYes").addEventListener("click", resetDay);
   document.getElementById("btnCopy").addEventListener("click", copySummary);
   document.getElementById("copyBox").addEventListener("click", function () {
     this.focus(); this.select();
   });
-  document.getElementById("btnPasteAdd").addEventListener("click", function () {
-    const text = document.getElementById("pasteBox").value;
-    const p = parsePaste(text);
-    if (!p) { showMsg("pasteMsg", "⚠️ «SCORE|нэр|оноо|нийт» мөрийг олж чадсангүй. Хуулсан мессежээ бүтнээр нь буулгана уу.", true); return; }
-    const r = addExternal(p.name, p.correct, p.answered);
-    if (!r) { showMsg("pasteMsg", "⚠️ Оноо буруу байна (0–100, хариулсан асуултаас ихгүй байх ёстой).", true); return; }
-    if (r.kept) showMsg("pasteMsg", "ℹ️ " + r.name + "-ийн өмнөх оноо (" + r.correct + " / 100) хэвээр үлдлээ.", false);
-    else showMsg("pasteMsg", "✅ " + r.name + " — " + r.correct + " / 100 нэмэгдлээ!", false);
-    document.getElementById("manMsg").hidden = true;
-  });
-  document.getElementById("btnManAdd").addEventListener("click", function () {
-    let name = document.getElementById("manCustom").value;
-    if (!name.trim()) {
-      const sel = document.querySelector("#manNames .man-chip.active");
-      name = sel ? sel.getAttribute("data-name") : "";
-    }
-    const sc = document.getElementById("manScore").value;
-    if (!String(name).trim()) { showMsg("manMsg", "⚠️ Эхлээд нэрээ сонгох эсвэл бичнэ үү.", true); return; }
-    if (sc === "" || !isFinite(Number(sc))) { showMsg("manMsg", "⚠️ Оноог 0–100 гэж бичнэ үү.", true); return; }
-    const r = addExternal(name, Number(sc), 100);
-    if (!r) { showMsg("manMsg", "⚠️ Оноог 0–100 хооронд бичнэ үү.", true); return; }
-    if (r.kept) showMsg("manMsg", "ℹ️ " + r.name + "-ийн өмнөх оноо (" + r.correct + " / 100) хэвээр үлдлээ.", false);
-    else showMsg("manMsg", "✅ " + r.name + " — " + r.correct + " / 100 нэмэгдлээ!", false);
-    document.getElementById("pasteMsg").hidden = true;
-  });
+  document.getElementById("btnBoardRefresh").addEventListener("click", loadBoard);
   document.getElementById("btnBoardReset").addEventListener("click", function () {
     document.getElementById("boardResetConfirm").hidden = false;
   });
@@ -946,9 +1337,8 @@ function bindEvents() {
     store = { tab: "board", active: null, byName: {}, ext: {} };
     save();
     document.getElementById("boardResetConfirm").hidden = true;
-    document.getElementById("pasteMsg").hidden = true;
-    document.getElementById("manMsg").hidden = true;
-    renderBoard();
+    renderQuizArea();
+    loadBoard();
   });
 }
 
