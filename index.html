@@ -60,6 +60,25 @@ section[hidden]{display:none;}
 .ex-mn{font-size:19px;font-weight:700;color:#1F2937;}
 .tip{margin-top:12px;background:#FEF3C7;border:3px solid #92400E;border-radius:14px;padding:10px 12px;font-size:20px;font-weight:800;}
 .tip b{font-weight:900;}
+/* ---------- 🎧 audio narration ---------- */
+.listen-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:60px;margin:12px 0 2px;padding:10px 14px;border-radius:14px;border:3px solid #111827;background:#DBEAFE;color:#111827;font-size:21px;font-weight:900;line-height:1.25;box-shadow:0 4px 0 #111827;text-align:center;}
+.listen-btn .ico{font-size:24px;line-height:1;}
+.listen-btn.playing{background:#111827;color:#fff;}
+.golden .listen-btn{background:var(--yellow);}
+.golden .listen-btn.playing{background:#111827;color:#fff;}
+.ex-ko{display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.ex-ko .ex-text{flex:1 1 auto;min-width:0;}
+.spk-btn{flex:0 0 auto;width:54px;height:54px;min-height:54px;padding:0;border-radius:50%;border:3px solid #111827;background:#fff;color:#111827;font-size:25px;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 #111827;}
+.spk-btn.playing{background:#111827;color:#fff;}
+.q-sent-row{display:flex;align-items:flex-start;gap:10px;margin:14px 0 4px;}
+.q-sent-row .q-sentence{flex:1 1 auto;min-width:0;margin:0;}
+.q-tts{flex:0 0 auto;width:56px;height:56px;min-height:56px;padding:0;border-radius:50%;border:3px solid #111827;background:#FEF3C7;color:#111827;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 #111827;}
+.opt-row{display:flex;align-items:stretch;gap:10px;}
+.opt-row .opt{flex:1 1 auto;min-width:0;}
+.tts-btn{flex:0 0 64px;width:64px;min-height:70px;padding:0;border-radius:16px;border:3px solid #111827;background:#FEF3C7;color:#111827;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 #111827;}
+.tts-btn.playing,.q-tts.playing{background:#111827;color:#fff;}
+#toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,20px);width:max-content;max-width:calc(100% - 28px);background:#111827;color:#fff;font-size:18px;font-weight:800;line-height:1.4;padding:12px 16px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:200;text-align:center;}
+#toast.show{opacity:1;transform:translate(-50%,0);}
 .summary-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:18px;background:#fff;}
 .summary-table th,.summary-table td{border:2px solid #111827;padding:8px 4px;text-align:center;vertical-align:middle;word-break:keep-all;overflow-wrap:anywhere;}
 .summary-table th{background:var(--navy);color:#fff;font-size:18px;font-weight:900;}
@@ -302,7 +321,10 @@ details.res-copy .big-btn{margin-top:10px;}
             <span class="q-rule" id="qRule"></span>
             <span class="q-hint" id="qHint" hidden></span>
           </div>
-          <div class="q-sentence" id="qSentence"></div>
+          <div class="q-sent-row">
+            <div class="q-sentence" id="qSentence"></div>
+            <button class="q-tts" id="btnTtsPrompt" type="button" aria-label="Өгүүлбэр сонсох" aria-pressed="false">🔊</button>
+          </div>
           <div class="q-mn" id="qMn"></div>
           <div class="opts" id="opts"></div>
           <div class="feedback" id="feedback" hidden>
@@ -493,6 +515,7 @@ function goldenHTML() {
   h += '<div class="g-box o"><div class="g-title">받침 ○ — доороо гийгүүлэгчтэй</div><div class="g-words">밥 · 물 · 책 · 사람</div><div class="g-res">→ 은 · 이 · 을 · 과 · 으로</div></div>';
   h += '<div class="g-box x"><div class="g-title">받침 × — доороо гийгүүлэгчгүй (эгшгээр төгссөн)</div><div class="g-words">나 · 우유 · 택시 · 엄마</div><div class="g-res">→ 는 · 가 · 를 · 와 · 로</div></div>';
   h += '<div class="g-special">⚠️ Онцгой дүрэм: <b>«ㄹ»</b> гийгүүлэгчтэй үг (지하철, 연필, 서울) <b>(으)로</b> биш <b>«로»</b> авна! → 지하철로 ✓</div>';
+  h += '<button class="listen-btn" type="button" data-audio="audio/golden.mp3" aria-pressed="false"><span class="ico">🎧</span><span class="lbl">Тайлбар сонсох</span></button>';
   h += '</div>';
   return h;
 }
@@ -500,6 +523,7 @@ function ruleCardHTML(r) {
   let h = "";
   h += '<article class="rule-card" style="--ac:' + r.color + '">';
   h += '<div class="rule-head"><div class="rule-num">' + r.id + '</div><div><div class="rule-ko">' + esc(r.ko) + '</div><div class="rule-mn">' + esc(r.mn) + '</div></div></div>';
+  h += '<button class="listen-btn" type="button" data-audio="audio/rule_' + ('0' + r.id).slice(-2) + '.mp3" aria-pressed="false"><span class="ico">🎧</span><span class="lbl">Тайлбар сонсох</span></button>';
   h += '<div class="rule-ask">' + esc(r.ask) + '</div>';
   h += '<div class="formula">';
   r.formula.forEach(function (f) {
@@ -507,8 +531,8 @@ function ruleCardHTML(r) {
   });
   h += '</div>';
   h += '<div>';
-  r.examples.forEach(function (e) {
-    h += '<div class="ex"><div class="ex-ko">' + esc(e[0]) + '</div><div class="ex-mn">' + esc(e[1]) + '</div></div>';
+  r.examples.forEach(function (e, j) {
+    h += '<div class="ex"><div class="ex-ko"><span class="ex-text">' + esc(e[0]) + '</span><button class="spk-btn" type="button" data-audio="audio/ex_' + ('0' + r.id).slice(-2) + '_' + (j + 1) + '.mp3" aria-label="Жишээ сонсох" aria-pressed="false">🔊</button></div><div class="ex-mn">' + esc(e[1]) + '</div></div>';
   });
   h += '</div>';
   h += '<div class="tip"><b>⚠️ Анхаар!</b> ' + esc(r.tip) + '</div>';
@@ -526,6 +550,7 @@ function summaryTableHTML() {
   return h;
 }
 function renderLesson() {
+  stopAllAudio();
   const el = document.getElementById("tab-lesson");
   let h = goldenHTML();
   h += '<h2 class="sec-title">📖 Гол 10 дүрэм</h2>';
@@ -539,6 +564,7 @@ function renderLesson() {
 
 /* ---------------- tabs ---------------- */
 function setTab(tab) {
+  stopAllAudio();
   store.tab = tab;
   save();
   renderTabs();
@@ -669,6 +695,7 @@ function selectDay(d) {
   window.scrollTo(0, 0);
 }
 function renderDayView() {
+  stopAllAudio();
   const L = getLearner();
   const d = L.day || 1;
   const day = dayInfo(d);
@@ -725,6 +752,7 @@ function startDayQuiz() {
 
 /* ---------------- quiz ---------------- */
 function renderQuiz() {
+  stopAllAudio();
   const L = getLearner();
   const d = L.day || 1;
   const day = dayInfo(d);
@@ -748,6 +776,10 @@ function renderQuiz() {
   const hintEl = document.getElementById("qHint");
   if (q.hint) { hintEl.hidden = false; hintEl.textContent = q.hint; } else { hintEl.hidden = true; }
   document.getElementById("qSentence").innerHTML = sentenceHTML(q.s);
+  const ttsPrompt = document.getElementById("btnTtsPrompt");
+  ttsPrompt.setAttribute("data-tts", speakableSentence(q.s));
+  ttsPrompt.classList.remove("playing");
+  ttsPrompt.setAttribute("aria-pressed", "false");
   document.getElementById("qMn").textContent = q.mn;
 
   const ans = A[String(q.id)] || null;
@@ -762,7 +794,8 @@ function renderQuiz() {
       else if (o === ans.pick) { cls += " wrong"; mark = " ❌"; }
       else { cls += " dim"; }
     }
-    oh += '<button class="' + cls + '" type="button" data-opt="' + esc(o) + '"' + (ans ? " disabled" : "") + '>' + esc(o) + mark + '</button>';
+    oh += '<div class="opt-row"><button class="' + cls + '" type="button" data-opt="' + esc(o) + '"' + (ans ? " disabled" : "") + '>' + esc(o) + mark + '</button>';
+    oh += '<button class="tts-btn" type="button" data-tts="' + esc(o) + '" aria-label="Сонсох: ' + esc(o) + '" aria-pressed="false">🔊</button></div>';
   });
   optsEl.innerHTML = oh;
   if (!ans) {
@@ -923,6 +956,7 @@ function buildSummary() {
   return lines.join("\n");
 }
 function renderResult() {
+  stopAllAudio();
   const L = getLearner();
   const name = store.active;
   const d = L.resultDay || L.day || 1;
@@ -1267,8 +1301,160 @@ function loadBoard() {
   });
 }
 
+/* ---------------- 🎧 audio narration (MP3) + ko-KR Web Speech ---------------- */
+let lessonAudio = null;
+let lessonBtn = null;
+let ttsUtter = null;
+let toastTimer = null;
+let koVoice = null;
+
+function showToast(msg) {
+  let el = document.getElementById("toast");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "toast";
+    el.setAttribute("role", "status");
+    el.setAttribute("aria-live", "polite");
+    document.body.appendChild(el);
+  }
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { el.classList.remove("show"); }, 3400);
+}
+function resetLessonBtn(btn) {
+  if (!btn) return;
+  btn.classList.remove("playing");
+  btn.setAttribute("aria-pressed", "false");
+  const ic = btn.querySelector(".ico");
+  const lb = btn.querySelector(".lbl");
+  if (lb) {
+    if (ic) ic.textContent = "🎧";
+    lb.textContent = "Тайлбар сонсох";
+  } else {
+    btn.textContent = "🔊";
+  }
+}
+function stopAllAudio() {
+  if (lessonAudio) {
+    try { lessonAudio.pause(); lessonAudio.currentTime = 0; } catch (e) {}
+    lessonAudio = null;
+  }
+  if (lessonBtn) { resetLessonBtn(lessonBtn); lessonBtn = null; }
+  if (ttsUtter) {
+    ttsUtter = null;
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".spk-btn.playing"), resetLessonBtn);
+  Array.prototype.forEach.call(document.querySelectorAll(".tts-btn.playing, .q-tts.playing"), function (b) {
+    b.classList.remove("playing");
+    b.setAttribute("aria-pressed", "false");
+  });
+}
+function playLessonAudio(btn) {
+  const src = btn.getAttribute("data-audio");
+  if (!src) return;
+  if (lessonBtn === btn && lessonAudio && !lessonAudio.paused) {
+    stopAllAudio();
+    return;
+  }
+  stopAllAudio();
+  let a;
+  try { a = new Audio(src); } catch (e) { showToast("⚠️ Аудио тоглуулж чадсангүй."); return; }
+  lessonAudio = a;
+  lessonBtn = btn;
+  btn.classList.add("playing");
+  btn.setAttribute("aria-pressed", "true");
+  const ic = btn.querySelector(".ico");
+  const lb = btn.querySelector(".lbl");
+  if (lb) {
+    if (ic) ic.textContent = "⏸";
+    lb.textContent = "Зогсоох";
+  } else {
+    btn.textContent = "⏸";
+  }
+  a.addEventListener("ended", function () {
+    if (lessonAudio === a) { lessonAudio = null; lessonBtn = null; resetLessonBtn(btn); }
+  });
+  a.addEventListener("error", function () {
+    if (lessonAudio === a) { lessonAudio = null; lessonBtn = null; resetLessonBtn(btn); showToast("⚠️ Аудио ачаалагдсангүй. Интернэтээ шалгаад дахин оролдоно уу."); }
+  });
+  const p = a.play();
+  if (p && p.catch) {
+    p.catch(function () {
+      if (lessonAudio === a) { lessonAudio = null; lessonBtn = null; resetLessonBtn(btn); showToast("⚠️ Аудио тоглуулж чадсангүй. Дахин дарж үзнэ үү."); }
+    });
+  }
+}
+function ttsSupported() {
+  return typeof window !== "undefined" && "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance !== "undefined";
+}
+function refreshKoVoice() {
+  if (!ttsSupported()) return;
+  try {
+    const vs = window.speechSynthesis.getVoices() || [];
+    koVoice = null;
+    for (let i = 0; i < vs.length; i++) {
+      if (/^ko([-_]|$)/i.test(vs[i].lang || "")) { koVoice = vs[i]; break; }
+    }
+  } catch (e) { koVoice = null; }
+}
+function speakKo(btn) {
+  const text = (btn.getAttribute("data-tts") || "").replace(/\s+/g, " ").trim();
+  if (!text) return;
+  if (!ttsSupported()) {
+    showToast("⚠️ Энэ хөтөч солонгос дуу унших боломжгүй байна. Safari эсвэл Chrome-оор нээнэ үү.");
+    return;
+  }
+  if (btn.classList.contains("playing")) { stopAllAudio(); return; }
+  stopAllAudio();
+  try {
+    const u = new window.SpeechSynthesisUtterance(text);
+    u.lang = "ko-KR";
+    if (!koVoice) refreshKoVoice();
+    if (koVoice) u.voice = koVoice;
+    u.rate = 0.9;
+    u.pitch = 1;
+    const clear = function () {
+      btn.classList.remove("playing");
+      btn.setAttribute("aria-pressed", "false");
+      if (ttsUtter === u) ttsUtter = null;
+    };
+    u.onend = clear;
+    u.onerror = function (ev) {
+      clear();
+      if (ev && ev.error && ev.error !== "canceled" && ev.error !== "interrupted") {
+        showToast("⚠️ Солонгос дуу уншиж чадсангүй. Утасныхаа хэлний тохиргоог шалгаад, Safari эсвэл Chrome-оор нээнэ үү.");
+      }
+    };
+    ttsUtter = u;
+    btn.classList.add("playing");
+    btn.setAttribute("aria-pressed", "true");
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(u);
+    setTimeout(function () {
+      if (ttsUtter === u && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) clear();
+    }, Math.max(2600, text.length * 260));
+  } catch (e) {
+    showToast("⚠️ Дуу уншихад алдаа гарлаа. Дахин оролдоно уу.");
+  }
+}
+function speakableSentence(s) {
+  return String(s).replace(/\(\s*___\s*\)/g, " ").replace(/\s+/g, " ").trim();
+}
+
 /* ---------------- events ---------------- */
 function bindEvents() {
+  document.addEventListener("click", function (ev) {
+    let el = ev.target;
+    while (el && el !== document) {
+      if (el.getAttribute) {
+        if (el.hasAttribute("data-audio")) { playLessonAudio(el); return; }
+        if (el.hasAttribute("data-tts")) { speakKo(el); return; }
+      }
+      el = el.parentNode;
+    }
+  });
   ["lesson", "quiz", "board"].forEach(function (t) {
     document.getElementById("tabBtn-" + t).addEventListener("click", function () { setTab(t); });
   });
@@ -1346,6 +1532,10 @@ function bindEvents() {
 renderLesson();
 bindEvents();
 renderTabs();
+if (ttsSupported()) {
+  refreshKoVoice();
+  try { window.speechSynthesis.addEventListener("voiceschanged", refreshKoVoice); } catch (e) { window.speechSynthesis.onvoiceschanged = refreshKoVoice; }
+}
 </script>
 </body>
 </html>
